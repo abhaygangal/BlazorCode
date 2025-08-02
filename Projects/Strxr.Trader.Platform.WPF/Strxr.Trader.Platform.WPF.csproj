@@ -1,0 +1,16 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <UseWPF>true</UseWPF>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Configurations>Debug;Release;Staging</Configurations>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Strxr.Trader.Common\Strxr.Trader.Common.csproj" />
+    <ProjectReference Include="..\Strxr.Trader.Interfaces\Strxr.Trader.Interfaces.csproj" />
+  </ItemGroup>
+
+</Project>

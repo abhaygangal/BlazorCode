@@ -1,0 +1,24 @@
+﻿<div>
+    @if (AppState.AppSettings.NavStyle == NavStyle.Desktop)
+    {
+        <DxToastProvider Name="@AppState.LocalToastProviderName"
+                         MaxToastCount="10"
+                         HorizontalAlignment="HorizontalAlignment.Right"
+                         VerticalAlignment="VerticalEdge.Bottom"
+                         Width="auto"
+                         ShowCloseButton="true"
+                         ThemeMode="AppState.AppSettings.ToastProviderSettings.ThemeMode"
+                         AnimationType="AppState.AppSettings.ToastProviderSettings.AnimationType" />
+    }
+    @if (AppState.AppSettings.NavStyle == NavStyle.BrowserApp)
+    {
+        <DxToastProvider Name="@AppState.HomeToastProviderName"
+                         MaxToastCount="10"
+                         HorizontalAlignment="HorizontalAlignment.Right"
+                         VerticalAlignment="VerticalEdge.Bottom"
+                         Width="auto"
+                         ShowCloseButton="true"
+                         ThemeMode="AppState.AppSettings.ToastProviderSettings.ThemeMode"
+                         AnimationType="AppState.AppSettings.ToastProviderSettings.AnimationType" />
+    }
+</div>

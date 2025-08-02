@@ -1,0 +1,12 @@
+﻿@if (!string.IsNullOrEmpty(StyleString))
+{
+    <div style="@(StyleString)">
+        @ChildContent
+    </div>
+}
+else
+{
+    <div>
+        @ChildContent
+    </div>
+}

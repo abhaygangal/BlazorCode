@@ -1,0 +1,46 @@
+﻿<style>
+
+    .up-down-indicator-up {
+        background: green;
+        color: white;
+        animation: flashGreen 0.5s ease-in-out;
+    }
+
+    .up-down-indicator-down {
+        background: red;
+        color: white;
+        animation: flashRed 0.5s ease-in-out;
+    }
+
+    @@keyframes flashGreen {
+        0% {
+            opacity: 0;
+        }
+
+        20% {
+            opacity: .5;
+        }
+
+        100% {
+            opacity: 0;
+        }
+    }
+
+    @@keyframes flashRed {
+        0% {
+            opacity: 0;
+        }
+
+        20% {
+            opacity: .5;
+        }
+
+        100% {
+            opacity: 0;
+        }
+    }
+</style>
+
+<div style="font-weight: bold">
+    <Label class="@_upDownClass">@_currentValue</Label>
+</div>

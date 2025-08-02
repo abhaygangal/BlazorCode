@@ -1,0 +1,16 @@
+﻿<DxPopup
+    @bind-Visible="@PopupVisible"
+    ShowFooter="true"
+    CloseOnEscape="false"
+    CloseOnOutsideClick="false"
+    ShowCloseButton="false"
+    HeaderText="@HeaderText"
+>
+    <BodyContentTemplate>
+        <MultiLineParagraph Lines="@MessageLines"></MultiLineParagraph>
+    </BodyContentTemplate>
+    <FooterContentTemplate>
+        <DxButton CssClass="popup-button my-1 ms-2" RenderStyle="ButtonRenderStyle.Primary" Text="@PrimaryCaption" Click="PrimaryClicked" />
+        <DxButton CssClass="popup-button my-1 ms-2" RenderStyle="ButtonRenderStyle.Secondary" Text="@SecondaryCaption" Click="SecondaryClicked" />
+    </FooterContentTemplate>
+</DxPopup>

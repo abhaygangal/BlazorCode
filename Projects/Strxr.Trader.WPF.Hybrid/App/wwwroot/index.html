@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ST RXR Trading</title>
+    <base href="/" />
+    <link rel="stylesheet" href="css/bootstrap/bootstrap.min.css" />
+    <link href="_content/DevExpress.Blazor.Themes/blazing-dark.bs5.min.css" asp-append-version="true" rel="stylesheet" />
+    <!--<link href="_content/DevExpress.Blazor.Themes/blazing-berry.bs5.min.css" asp-append-version="true" rel="stylesheet" />-->
+    <!--<link href="_content/DevExpress.Blazor.Themes/purple.bs5.min.css" asp-append-version="true" rel="stylesheet" />-->
+    <!--<link href="_content/DevExpress.Blazor.Themes/office-white.bs5.min.css" asp-append-version="true" rel="stylesheet" />-->
+    <!--<link href="_content/DevExpress.Blazor.Themes/bootstrap-external.bs5.min.css" asp-append-version="true" rel="stylesheet" />-->
+    <link rel="stylesheet" href="css/app.css" />
+    <link rel="stylesheet" href="css/MyStyles.css" />
+    <link rel="icon" type="image/png" href="favicon.png" />
+</head>
+
+<body>
+    <div id="app">
+        <svg class="loading-progress">
+            <circle r="40%" cx="50%" cy="50%" />
+            <circle r="40%" cx="50%" cy="50%" />
+        </svg>
+        <div class="loading-progress-text"></div>
+    </div>
+
+    <div id="blazor-error-ui">
+        An unhandled error has occurred.
+        <a href="" class="reload">Reload</a>
+        <a class="dismiss">🗙</a>
+    </div>
+    <script src="_framework/blazor.webview.js"></script>
+    <script>
+        window.setupBlazorCommunication = (dotNetHelper) => {
+            window.blazorComponentReference = dotNetHelper;
+        };
+
+        window.triggerPanelClose = async (containerId) => {
+            console.log('Closing blazor component');
+            console.log(containerId);
+            await window.blazorComponentReference.invokeMethodAsync('PanelClosingOrNavigating', containerId);
+        };
+
+        window.registerContainer = async (containerId) => {
+            console.log('Registering blazor component');
+            console.log(containerId);
+            window.webViewContainerId = containerId;
+        };
+
+        window.getWebContainerID = async () => {
+            console.log('returning container Id');
+            return window.webViewContainerId;
+        };
+
+        window.changePasswordVisibility = (showPassword) => {
+            var passInput = document.querySelector("#strxrPasswordBox input");
+            if (passInput) {
+                passInput.type = showPassword ? "text" : "password";
+            }
+        }
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,59 @@
+﻿@typeparam TCacheType where TCacheType : Strxr.Trader.Common.Interfaces.IKeyProvider, Strxr.Trader.Blazor.Components.Services.Cache.ICacheData, Strxr.Trader.Common.Trackable.ITrackable
+<style>
+
+    .grid-container {
+        height: 300px;
+        overflow: scroll;
+    }
+
+</style>
+<div class="d-flex flex-fill pt-1 pb-2 w-100">
+    <DxPopup @bind-Visible="@PopupVisible"
+             ShowFooter="true"
+             CloseOnEscape="false"
+             CloseOnOutsideClick="false"
+             ShowCloseButton="false"
+             Width="70%"
+             Height="70%"
+             AllowResize="true"
+             AllowDrag="true"
+             HeaderText="@HeaderText">
+        <BodyContentTemplate>
+            <div class="grid-container">
+            <DxGrid Data="@_cacheProvider.CacheData"
+                    SelectionMode="GridSelectionMode.Single"
+                    KeyFieldName="CacheKey"
+                    ValidationEnabled="false"
+                    ShowFilterRow="true"
+                    VirtualScrollingEnabled="true"
+                    ColumnResizeMode="GridColumnResizeMode.ColumnsContainer">
+                <Columns>
+                    <DxGridDataColumn FieldName="Symbol" Caption="Symbol" MinWidth="50" ReadOnly="true"/>
+                    <DxGridDataColumn FieldName="CacheKey" Caption="Option Chain" MinWidth="50" ReadOnly="true"/>
+                    <DxGridDataColumn FieldName="Strike" Caption="Strike" MinWidth="50" ReadOnly="true"/>
+                    <DxGridDataColumn FieldName="Expiration" Caption="Expiration" MinWidth="50" ReadOnly="true"/>
+                    <DxGridDataColumn FieldName="PutCall" Caption="Put/Call" MinWidth="50" ReadOnly="true"/>
+                    <DxGridDataColumn FieldName="Delta" Caption="Delta" MinWidth="50" ReadOnly="true"/>
+                    <DxGridDataColumn FieldName="TimeValue" Caption="Time Value" MinWidth="50" ReadOnly="true"/>
+                    <DxGridDataColumn FieldName="Bid" Caption="Bid" MinWidth="50" DisplayFormat="N2" ReadOnly="true"/>
+                    <DxGridDataColumn FieldName="Ask" Caption="Ask" MinWidth="50" DisplayFormat="N2" ReadOnly="true"/>
+                    <DxGridDataColumn FieldName="Last" Caption="Last" MinWidth="50" ReadOnly="true"/>
+                    <DxGridDataColumn FieldName="Volume" Caption="Volume" MinWidth="50" ReadOnly="true"/>
+                    <DxGridDataColumn FieldName="High" Caption="High" MinWidth="50" ReadOnly="true"/>
+                    <DxGridDataColumn FieldName="Low" Caption="Low" MinWidth="50" ReadOnly="true"/>
+                    <DxGridDataColumn FieldName="Close" Caption="Close" MinWidth="50" ReadOnly="true"/>
+                    <DxGridDataColumn FieldName="BidSize" Caption="Bid Size" MinWidth="50" ReadOnly="true"/>
+                    <DxGridDataColumn FieldName="AskSize" Caption="Ask Size" MinWidth="50" ReadOnly="true"/>
+                    <DxGridDataColumn FieldName="LastSize" Caption="LastSize" MinWidth="50" ReadOnly="true"/>
+                    <DxGridDataColumn FieldName="Change" Caption="Change" MinWidth="50" ReadOnly="true"/>
+                    <DxGridDataColumn FieldName="ChangePercent" Caption="Change Percent" MinWidth="50" ReadOnly="true"/>
+                </Columns>
+            </DxGrid>
+            </div>
+        </BodyContentTemplate>
+        <FooterContentTemplate>
+            <DxButton CssClass="popup-button my-1 ms-2" RenderStyle="ButtonRenderStyle.Primary" Text="Select" Click="OnOkClick" />
+            <DxButton CssClass="popup-button my-1 ms-2" RenderStyle="ButtonRenderStyle.Secondary" Text="Cancel" Click="OnCancelClick" />
+        </FooterContentTemplate>
+    </DxPopup>
+</div>

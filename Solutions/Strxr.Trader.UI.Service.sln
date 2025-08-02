@@ -1,0 +1,43 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.9.34728.123
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Strxr.Trader.UI.Service", "..\Projects\Strxr.Trader.UI.Service\Strxr.Trader.UI.Service.csproj", "{2F23B19B-CA19-4FAD-82BB-7969742C1F20}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Strxr.Trader.Common", "..\Projects\Strxr.Trader.Common\Strxr.Trader.Common.csproj", "{EC86E362-FCD3-42DE-B10B-D9197A33F4E4}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Strxr.Trader.Interfaces", "..\Projects\Strxr.Trader.Interfaces\Strxr.Trader.Interfaces.csproj", "{289D5828-FE0E-4E6B-902B-18C041631274}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Strxr.Trader.Attributes", "..\Projects\Strxr.Trader.Attributes\Strxr.Trader.Attributes.csproj", "{D4043D93-7BE9-457E-BEDB-BAD7D64BF183}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{2F23B19B-CA19-4FAD-82BB-7969742C1F20}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2F23B19B-CA19-4FAD-82BB-7969742C1F20}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2F23B19B-CA19-4FAD-82BB-7969742C1F20}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2F23B19B-CA19-4FAD-82BB-7969742C1F20}.Release|Any CPU.Build.0 = Release|Any CPU
+		{EC86E362-FCD3-42DE-B10B-D9197A33F4E4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{EC86E362-FCD3-42DE-B10B-D9197A33F4E4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{EC86E362-FCD3-42DE-B10B-D9197A33F4E4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{EC86E362-FCD3-42DE-B10B-D9197A33F4E4}.Release|Any CPU.Build.0 = Release|Any CPU
+		{289D5828-FE0E-4E6B-902B-18C041631274}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{289D5828-FE0E-4E6B-902B-18C041631274}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{289D5828-FE0E-4E6B-902B-18C041631274}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{289D5828-FE0E-4E6B-902B-18C041631274}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D4043D93-7BE9-457E-BEDB-BAD7D64BF183}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D4043D93-7BE9-457E-BEDB-BAD7D64BF183}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D4043D93-7BE9-457E-BEDB-BAD7D64BF183}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D4043D93-7BE9-457E-BEDB-BAD7D64BF183}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {ADED6F64-B558-431F-9ECA-E46AF2F2BA30}
+	EndGlobalSection
+EndGlobal

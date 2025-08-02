@@ -1,0 +1,6 @@
+@Strxr.Trader.UI.Service_HostAddress = http://localhost:5271
+
+GET {{Strxr.Trader.UI.Service_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

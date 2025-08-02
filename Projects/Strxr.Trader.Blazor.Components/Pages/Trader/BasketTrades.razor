@@ -1,0 +1,490 @@
+﻿@using System.Collections.ObjectModel
+@using System.Security.Policy
+@using DevExpress.Pdf.Native.BouncyCastle.Asn1.X509.Qualified
+@using Strxr.Trader.Blazor.Components.Services.StaticData
+@using Strxr.Trader.Blazor.Components.ViewModels.Trading
+@using Strxr.Trader.Common.FileServices
+@using Blazored.FluentValidation
+@inherits StrxrBaseComponent
+
+<style>
+    .inline-editor {
+        display: inline-block
+    }
+
+    /*     .inline-combobox {
+                    display: inline-flex
+                }
+             */
+    .inline-combobox .dx-dropdowneditor-button {
+        display: inline-flex
+    }
+
+
+    .inline-combobox {
+        display: inline-flex;
+        vertical-align: middle;
+    }
+
+    .grid-container {
+        height: 500px;
+        overflow: scroll;
+    }
+
+    .main-container {
+        height: 800px;
+    }
+</style>
+<NavigationLock ConfirmExternalNavigation="true"
+                @ref="_navLock"
+                OnBeforeInternalNavigation="@OnBeforeInternalNavigationAsync" />
+<ToastProvider />
+<DialogService @ref="DlgService"></DialogService>
+<StrxrContainer>
+    <div class="main-container">
+        <DxLoadingPanel IndicatorAnimationType="WaitIndicatorAnimationType.Pulse"
+                        CssClass="w-100"
+                        @bind-Visible="@IsLoadingPanelVisible"
+                        IndicatorVisible="true"
+                        IndicatorAreaVisible="true"
+                        IsContentBlocked="true"
+                        ApplyBackgroundShading="true"
+                        Text="@LoadingPanelText"
+                        TextAlignment="LoadingPanelTextAlignment.Right">
+            <DxGridLayout CssClass="w-100 ch-480" ColumnSpacing="2px" RowSpacing="2px">
+                <Rows>
+                    <DxGridLayoutRow Areas="basket-data-sources" Height="auto" />
+                    <DxGridLayoutRow Areas="basket-write-options" Height="auto" />
+                    <DxGridLayoutRow Areas="basket-orders" Height="auto" />
+                    <DxGridLayoutRow Areas="basket-order-data-actions" Height="auto" />
+                    <DxGridLayoutRow Areas="basket-summary" Height="120" />
+                    <DxGridLayoutRow Areas="execute-trades-actions" Height="auto" />
+                    <DxGridLayoutRow Areas="basket-execution-summary" />
+                </Rows>
+                <Columns>
+                    <DxGridLayoutColumn />
+                </Columns>
+                <Items>
+                    <DxGridLayoutItem Area="basket-data-sources">
+                        <Template>
+                            <DxGridLayout CssClass="w-100 ch-480" ColumnSpacing="2px" RowSpacing="2px">
+                                <Rows>
+                                    <DxGridLayoutRow Height="auto" />
+                                </Rows>
+                                <Columns>
+                                    <DxGridLayoutColumn />
+                                    <DxGridLayoutColumn Width="350px" />
+                                </Columns>
+                                <Items>
+                                    <DxGridLayoutItem Column="0">
+                                        <Template>
+                                            <div style="margin-top:5px">
+                                                <DxRadio GroupName="data-src-radio-group"
+                                                         @bind-GroupValue="@BasketVm.BasketSource"
+                                                         Value="@BasketConstants.BasketFileSource"
+                                                         CssClass="inline-combobox">
+                                                    File
+                                                </DxRadio>
+                                                <DxComboBox CssClass="cw-480 inline-combobox" Data="@BasketVm.ExcelFilesSource"
+                                                            TextFieldName="@nameof(FileName.FileNameOnly)"
+                                                            @bind-Text="@BasketVm.ExcelFileText"
+                                                            @bind-Value="@BasketVm.SelectedExcelFile"
+                                                            Enabled="@BasketVm.FileBasketSelectionEnabled"
+                                                            AllowUserInput="true" NullText="Select File">
+                                                    <ItemDisplayTemplate>
+                                                        <div class="combobox-item-template">
+                                                            <div class="combobox-item-template-text">
+                                                                <span title="@context.DataItem.DirectoryName">@context.DataItem.FileNameOnly</span>
+                                                            </div>
+                                                        </div>
+                                                    </ItemDisplayTemplate>
+                                                </DxComboBox>
+                                                <DxButton CssClass="my-1 ms-2 inline-combobox" RenderStyle="ButtonRenderStyle.Primary" Text="Browse" Click="OnBrowseClick" />
+                                                <DxButton CssClass="my-1 ms-2 inline-combobox" RenderStyle="ButtonRenderStyle.Primary" Text="Save Template" Click="OnSaveBasketTemplate" />
+                                                <DxRadio GroupName="data-src-radio-group"
+                                                         @bind-GroupValue="@BasketVm.BasketSource"
+                                                         Value="@BasketConstants.BasketDbSource"
+                                                         CssClass="inline-combobox" style="margin-left:30px">
+                                                    Database
+                                                </DxRadio>
+                                                <DxComboBox CssClass="cw-480 inline-combobox" Data="@BasketVm.DbBasketSource"
+                                                            TextFieldName="@nameof(BasketViewModel.BasketName)"
+                                                            @bind-Text="@BasketVm.DbBasketText"
+                                                            @bind-Value="@BasketVm.SelectedDbBasket"
+                                                            Enabled="@BasketVm.DbBasketSelectionEnabled"
+                                                            AllowUserInput="true" NullText="Select or Enter Basket Name" />
+                                                <label style="margin-left:60px">Multiplier </label>
+                                                <DxSpinEdit @bind-Value="@BasketLoadMultiplier" style="width:60px;" CssClass="inline-combobox" ShowSpinButtons="false" />
+                                                <DxButton CssClass="my-1 ms-2 inline-combobox" RenderStyle="ButtonRenderStyle.Primary" Text="Load" Click="OnLoadBasket" />
+                                                <DxButton CssClass="my-1 ms-2 inline-combobox" RenderStyle="ButtonRenderStyle.Primary" Text="Save Basket" Click="OnSaveDbBasket" />
+                                            </div>
+                                        </Template>
+                                    </DxGridLayoutItem>
+                                    <DxGridLayoutItem Column="1">
+                                        <Template>
+                                            <SectionHeader>
+                                                <div style="margin-top:5px">
+                                                    <label>User Account </label>
+                                                    <DxComboBox CssClass="cw-480 inline-combobox" Data="@UserAccounts"
+                                                                @bind-Value="@SelectedUser" NullText="User Account" />
+                                                </div>
+                                            </SectionHeader>
+                                        </Template>
+                                    </DxGridLayoutItem>
+                                </Items>
+                            </DxGridLayout>
+                        </Template>
+                    </DxGridLayoutItem>
+                    <DxGridLayoutItem Area="basket-write-options">
+                        <Template>
+                            <DxGridLayout CssClass="w-100 ch-480" ColumnSpacing="2px" RowSpacing="2px">
+                                <Rows>
+                                    <DxGridLayoutRow Areas="header header" Height="auto" />
+                                    <DxGridLayoutRow Areas="sell-calls buy-put" Height="auto" />
+                                    <DxGridLayoutRow Areas="close-options-positions close-options-positions" Height="auto" />
+                                    <DxGridLayoutRow Areas="option-actions option-actions" Height="auto" />
+                                </Rows>
+                                <Columns>
+                                    <DxGridLayoutColumn Width="600px" />
+                                    <DxGridLayoutColumn />
+                                </Columns>
+                                <Items>
+                                    <DxGridLayoutItem Area="header">
+                                        <Template>
+                                            <SectionHeader>
+                                                Write Options
+                                            </SectionHeader>
+                                        </Template>
+                                    </DxGridLayoutItem>
+                                    <DxGridLayoutItem Area="sell-calls">
+                                        <Template>
+                                            <DxCheckBox CssClass="w-100"
+                                                        @bind-Checked="@BasketVm.SellCoveredCalls"
+                                                        Alignment="CheckBoxContentAlignment.Left"
+                                                        LabelPosition="LabelPosition.Right">
+                                                Sell Calls
+                                            </DxCheckBox>
+                                            <p>
+                                                Write options with nearest expiration
+                                                that is at least <DxSpinEdit @bind-Value="@BasketVm.SellCallsNearestExpirationDays"
+                                                                             Enabled="@BasketVm.SellCallsDaysEditEnabled"
+                                                                             style="width:60px;"
+                                                                             CssClass="inline-combobox" ShowSpinButtons="false" />
+                                                days away.
+                                                <br />
+                                                <DxRadio GroupName="data-src-radio-group"
+                                                         @bind-GroupValue="@BasketVm.SellCallsStrikeSelectionStrategy"
+                                                         Value="@BasketConstants.DeltaOptWriteStrategy"
+                                                         CssClass="inline-combobox"
+                                                         Enabled="@BasketVm.SellCoveredCalls">
+                                                    Use strike that is nearest to
+                                                </DxRadio>
+
+                                                <DxSpinEdit @bind-Value="@BasketVm.SellCallsStrikeNearestToDelta" style="width:60px;" CssClass="inline-combobox" ShowSpinButtons="false" Enabled="@BasketVm.SellCallsDeltaEditEnabled" />
+                                                delta.
+                                                <br />
+                                                <DxRadio GroupName="data-src-radio-group"
+                                                         @bind-GroupValue="@BasketVm.SellCallsStrikeSelectionStrategy"
+                                                         Value="@BasketConstants.StrikeOptWriteStrategy"
+                                                         CssClass="inline-combobox"
+                                                         Enabled="@BasketVm.SellCoveredCalls">
+                                                    Use strike that is nearest to current stock price.
+                                                </DxRadio>
+                                            </p>
+                                        </Template>
+                                    </DxGridLayoutItem>
+                                    <DxGridLayoutItem Area="buy-put">
+                                        <Template>
+                                            <DxCheckBox CssClass="w-100"
+                                                        @bind-Checked="@BasketVm.BuyProtectivePuts"
+                                                        Alignment="CheckBoxContentAlignment.Left"
+                                                        LabelPosition="LabelPosition.Right">
+                                                Sell Puts
+                                            </DxCheckBox>
+                                            <p>
+                                                Write options with nearest expiration
+                                                that is at least <DxSpinEdit @bind-Value="@BasketVm.BuyPutsNearestExpirationDays"
+                                                                             Enabled="@BasketVm.SellPutsDaysEditEnabled"
+                                                                             style="width:60px;"
+                                                                             CssClass="inline-combobox" ShowSpinButtons="false" />
+                                                days away.
+                                                <br />
+                                                <DxRadio GroupName="data-src-radio-group"
+                                                         @bind-GroupValue="@BasketVm.BuyPutsStrikeSelectionStrategy"
+                                                         Value="@BasketConstants.DeltaOptWriteStrategy"
+                                                         CssClass="inline-combobox"
+                                                         Enabled="@BasketVm.BuyProtectivePuts">
+                                                    Use strike that is nearest to
+                                                </DxRadio>
+                                                <DxSpinEdit @bind-Value="@BasketVm.BuyPutsStrikeNearestToDelta" style="width:60px;"
+                                                            CssClass="inline-combobox" ShowSpinButtons="false" Enabled="@BasketVm.SellPutsDeltaEditEnabled" />
+                                                delta.
+                                                <br />
+                                                <DxRadio GroupName="data-src-radio-group"
+                                                         @bind-GroupValue="@BasketVm.BuyPutsStrikeSelectionStrategy"
+                                                         Value="@BasketConstants.StrikeOptWriteStrategy"
+                                                         CssClass="inline-combobox"
+                                                         Enabled="@BasketVm.BuyProtectivePuts">
+                                                    Use strike that is nearest to current stock price.
+                                                </DxRadio>
+                                            </p>
+                                        </Template>
+                                    </DxGridLayoutItem>
+                                    <DxGridLayoutItem Area="close-options-positions">
+                                        <Template>
+                                            <div class="gridlayout-content gridlayout-item">
+                                                <DxCheckBox CssClass="w-100"
+                                                            @bind-Checked="@BasketVm.CloseAllPositions"
+                                                            Alignment="CheckBoxContentAlignment.Left"
+                                                            LabelPosition="LabelPosition.Right">
+                                                    Close current same underlying options position
+                                                </DxCheckBox>
+                                            </div>
+                                        </Template>
+                                    </DxGridLayoutItem>
+                                    <DxGridLayoutItem Area="option-actions">
+                                        <Template>
+                                            <div class="gridlayout-content gridlayout-item">
+                                                <div class="d-flex flex-row flex-wrap" style="justify-content: end; margin: 5px;">
+                                                    <DxButton CssClass="my-1 ms-2" RenderStyle="ButtonRenderStyle.Primary" 
+                                                              Text="Add to basket" Click="OnAddToBasket"/>
+                                                </div>
+                                            </div>
+                                        </Template>
+                                    </DxGridLayoutItem>
+                                </Items>
+                            </DxGridLayout>
+                        </Template>
+                    </DxGridLayoutItem>
+                    <DxGridLayoutItem Area="basket-orders">
+                        <Template>
+                            <div class="gridlayout-content gridlayout-item">
+                                <div id="basket-grid-container" @oncontextmenu="@OnContextMenu" @oncontextmenu:preventDefault @onkeydown="@OnKeyDown">
+                                    <DxContextMenu @ref="@BasketContextMenu" PositionTarget="#basket-grid-container">
+                                        <Items>
+                                            <DxContextMenuItem Text="Basket Order Configuration" IconCssClass="menu-icon-clear menu-icon"></DxContextMenuItem>
+                                            <DxContextMenuItem Text="Add Basket Order" IconCssClass="menu-icon-copy menu-icon" BeginGroup="true" Click="OnAddOrderClick"></DxContextMenuItem>
+                                            <DxContextMenuItem Text="Delete Basket Order" IconCssClass="menu-icon-cut menu-icon" Click="OnDeleteOrderClick"></DxContextMenuItem>
+                                            <DxContextMenuItem Text="Clear Basket Orders" IconCssClass="menu-icon-copy menu-icon" BeginGroup="true" Click="OnClearOrderClick"></DxContextMenuItem>
+                                        </Items>
+                                    </DxContextMenu>
+                                    <SectionHeader>
+                                        Basket Orders
+                                    </SectionHeader>
+                                    <div class="grid-container">
+                                        <DxGrid @ref="Grid"
+                                                Data="@BasketOrders"
+                                                EditStart="@OnEditStart"
+                                                EditModelSaving="OnModelSaving"
+                                                CustomizeDataRowEditor="OnCustomizeDataRowEditor"
+                                                CustomizeEditModel="OnCustomizeEditModel"
+                                                SelectionMode="GridSelectionMode.Single"
+                                                KeyFieldName="ClientOrderId"
+                                                ValidationEnabled="true"
+                                                ShowFilterRow="true"
+                                                VirtualScrollingEnabled="true"
+                                                EditMode="GridEditMode.EditCell"
+                                                ColumnResizeMode="GridColumnResizeMode.ColumnsContainer">
+                                            <Columns>
+                                                <DxGridDataColumn FieldName="OrderId" Caption="Order Id" MinWidth="50" ReadOnly="true" />
+                                                <DxGridDataColumn FieldName="TwsOrderId" Caption="TWS Order Ref" MinWidth="50" ReadOnly="true" />
+                                                <DxGridDataColumn FieldName="OrderId" Caption="Transmit" MinWidth="50" Width="50">
+                                                    <CellDisplayTemplate>
+                                                        @{
+                                                            var order = (OrderViewModel)context.DataItem;
+                                                        }
+                                                        <DataActionButton Data="@order" @bind-Disabled="order.IsTransmitDisabled" Caption="@order.TransmitButtonCaption" />
+                                                    </CellDisplayTemplate>
+                                                    <CellEditTemplate>
+                                                        @{
+                                                            var order = (OrderViewModel)context.DataItem;
+                                                        }
+                                                        <DataActionButton Data="@order" @bind-Disabled="order.IsTransmitDisabled" Caption="@order.TransmitButtonCaption" />
+                                                    </CellEditTemplate>
+                                                </DxGridDataColumn>
+                                                <DxGridDataColumn FieldName="OrderId" Caption="Cancel" MinWidth="50" Width="50">
+                                                    <CellDisplayTemplate>
+                                                        @{
+                                                            var order = (OrderViewModel)context.DataItem;
+                                                        }
+                                                        <DataActionButton Data="@order" @bind-Disabled="order.IsCancelDisabled" Caption="@order.CancelButtonCaption" />
+                                                    </CellDisplayTemplate>
+                                                    <CellEditTemplate>
+                                                        @{
+                                                            var order = (OrderViewModel)context.DataItem;
+                                                        }
+                                                        <DataActionButton T="OrderViewModel" Data="@order" @bind-Disabled="order.IsCancelDisabled" Caption="@order.CancelButtonCaption" OnClick="CancelClicked" />
+                                                    </CellEditTemplate>
+                                                </DxGridDataColumn>
+                                                <DxGridDataColumn FieldName="BuySell" Caption="BuySell" MinWidth="50" Width="60">
+                                                    <CellDisplayTemplate>
+                                                        @{
+                                                            var order = (OrderViewModel)context.DataItem;
+                                                        }
+                                                        <BuySellButton @bind-BuySellValue="order.BuySell" />
+                                                    </CellDisplayTemplate>
+                                                    <CellEditTemplate>
+                                                        @{
+                                                            var order = (OrderViewModel)context.DataItem;
+                                                        }
+                                                        <BuySellButton @bind-BuySellValue="order.BuySell" />
+                                                    </CellEditTemplate>
+                                                </DxGridDataColumn>
+                                                <DxGridDataColumn FieldName="OrderType" Caption="Order Type" MinWidth="50">
+                                                    <CellEditTemplate>
+                                                        @{
+                                                            var order = (OrderViewModel)context.EditModel;
+                                                        }
+                                                        <DxComboBox Data="@order.OrderTypes" @bind-Value="@order.OrderType" />
+                                                    </CellEditTemplate>
+                                                </DxGridDataColumn>
+                                                <DxGridDataColumn FieldName="LimitPrice" Caption="Limit Price" MinWidth="50" DisplayFormat="N2">
+                                                    <CellEditTemplate>
+                                                        @{
+                                                            var order = (OrderViewModel)context.EditModel;
+                                                        }
+                                                        <DxSpinEdit @bind-Value="@order.LimitPrice" />
+                                                    </CellEditTemplate>
+                                                </DxGridDataColumn>
+                                                <DxGridDataColumn FieldName="ContractSymbol" Caption="Financial Instrument" MinWidth="50">
+                                                    <CellEditTemplate>
+                                                        @{
+                                                            var order = (OrderViewModel)context.EditModel;
+                                                        }
+                                                        <DxComboBox Data="@ResolvedSymbols.SymbolsList" @bind-Text="@order.ContractSymbol"
+                                                                    TData="string"
+                                                                    TValue="string"
+                                                                    SearchFilterCondition="ListSearchFilterCondition.StartsWith"
+                                                                    AllowUserInput="true" NullText="Enter Symbol" />
+                                                    </CellEditTemplate>
+                                                </DxGridDataColumn>
+                                                <DxGridDataColumn FieldName="ContractSecType" Caption="Sec Type" MinWidth="50">
+                                                    <CellEditTemplate>
+                                                        @{
+                                                            var order = (OrderViewModel)context.EditModel;
+                                                        }
+                                                        <DxComboBox Data="@BasketConstants.SecTypes" @bind-Value="@order.ContractSecType" />
+                                                    </CellEditTemplate>
+                                                </DxGridDataColumn>
+                                                <DxGridDataColumn FieldName="OptionChainId" Caption="Option Chain" MinWidth="50" ReadOnly="true" />
+                                                <DxGridDataColumn FieldName="ContractPutCall" Caption="Call/Put" MinWidth="50" ReadOnly="true" />
+                                                <DxGridDataColumn FieldName="ContractStrikePrice" Caption="Strike" MinWidth="50" ReadOnly="true" />
+                                                <DxGridDataColumn FieldName="ContractLastTradeDateOrMonth" Caption="Expiry" MinWidth="50" ReadOnly="true" />
+                                                <DxGridDataColumn FieldName="MarketValue" Caption="Market Value" MinWidth="50" ReadOnly="true" />
+                                                <DxGridDataColumn FieldName="Delta" Caption="Delta" MinWidth="50" ReadOnly="true" />
+                                                <DxGridDataColumn FieldName="TimeValue" Caption="Time Value" MinWidth="50" ReadOnly="true" />
+                                                <DxGridDataColumn FieldName="Bid" Caption="Bid" MinWidth="50" DisplayFormat="N2" ReadOnly="true" />
+                                                <DxGridDataColumn FieldName="Ask" Caption="Ask" MinWidth="50" DisplayFormat="N2" ReadOnly="true" />
+                                                <DxGridDataColumn FieldName="Last" Caption="Last" MinWidth="50" ReadOnly="true" />
+                                                <DxGridDataColumn FieldName="Volume" Caption="Volume" MinWidth="50" ReadOnly="true" />
+                                                <DxGridDataColumn FieldName="Change" Caption="Change" MinWidth="50" ReadOnly="true" />
+                                                <DxGridDataColumn FieldName="ChangePercent" Caption="Change Percent" MinWidth="50" ReadOnly="true" />
+                                                <DxGridDataColumn FieldName="BalanceQuantity" Caption="Balance Quantity" MinWidth="50" ReadOnly="true" />
+                                                <DxGridDataColumn FieldName="Quantity" Caption="Total Quantity" MinWidth="50" />
+                                                <DxGridDataColumn FieldName="TransmitQuantity" Caption="Transmit Quantity" MinWidth="50" ReadOnly="true" />
+                                            </Columns>
+                                            <EditFormTemplate Context="editOrderFormContext">
+                                                <DxFormLayout>
+                                                </DxFormLayout>
+                                            </EditFormTemplate>
+                                            <CustomValidators>
+                                                <CustomValidator DataItemValidating="ValidateGridData" />
+                                            </CustomValidators>
+                                            <ToolbarTemplate>
+                                                <DxToolbar ItemRenderStyleMode="ToolbarRenderStyleMode.Plain">
+                                                    <DxToolbarItem Text="Column Chooser" BeginGroup="true" Click="ColumnChooserItem_Click" IconCssClass="grid-toolbar-column-chooser" />
+                                                    <DxToolbarItem Text="Export" IconCssClass="grid-toolbar-export">
+                                                        <Items>
+                                                            <DxToolbarItem Text="To CSV" Click="ExportCsvItem_Click" />
+                                                            <DxToolbarItem Text="To XLSX" Click="ExportXlsxItem_Click" />
+                                                            <DxToolbarItem Text="To XLS" Click="ExportXlsItem_Click" />
+                                                        </Items>
+                                                    </DxToolbarItem>
+                                                </DxToolbar>
+                                            </ToolbarTemplate>
+                                        </DxGrid>
+                                    </div>
+                                </div>
+                            </div>
+                        </Template>
+                    </DxGridLayoutItem>
+                    <DxGridLayoutItem Area="basket-order-data-actions">
+                        <Template>
+                            <div class="gridlayout-content gridlayout-item">
+                                <div class="d-flex flex-row flex-wrap" style="justify-content: end; margin: 5px;">
+                                    <DxButton CssClass="my-1 ms-2" RenderStyle="ButtonRenderStyle.Primary" Text="Clear" />
+                                    <DxButton CssClass="my-1 ms-2" RenderStyle="ButtonRenderStyle.Primary" Text="Reverse" />
+                                </div>
+                            </div>
+                        </Template>
+                    </DxGridLayoutItem>
+                    <DxGridLayoutItem Area="basket-summary">
+                        <Template>
+                            <div class="gridlayout-content gridlayout-item">
+                                <SectionHeader>
+                                    Basket Summary
+                                </SectionHeader>
+                                <DxGrid PageSize="12"
+                                        Data="@BasketSummaries"
+                                        ValidationEnabled="false"
+                                        EditMode="GridEditMode.EditCell"
+                                        KeyboardNavigationEnabled="true">
+                                    <Columns>
+                                        <DxGridDataColumn FieldName="Description" Caption="Description" Width="200" MinWidth="50" />
+                                        <DxGridDataColumn FieldName="Currency" Caption="Currency" Width="100" MinWidth="50" />
+                                        <DxGridDataColumn FieldName="FilledOrders" Caption="Filled Orders" Width="200" MinWidth="50" />
+                                        <DxGridDataColumn FieldName="TotalOrders" Caption="Total Orders" Width="200" MinWidth="50" />
+                                        <DxGridDataColumn FieldName="PercentOrders" Caption="Percent Orders" Width="200" MinWidth="50" />
+                                    </Columns>
+                                </DxGrid>
+                            </div>
+                        </Template>
+                    </DxGridLayoutItem>
+                    <DxGridLayoutItem Area="execute-trades-actions">
+                        <Template>
+                            <div class="gridlayout-content gridlayout-item">
+                                <div class="d-flex flex-row flex-wrap" style="justify-content: end; margin: 5px;">
+                                    <DxButton CssClass="my-1 ms-2" RenderStyle="ButtonRenderStyle.Primary" Text="Transmit" />
+                                    <DxButton CssClass="my-1 ms-2" RenderStyle="ButtonRenderStyle.Primary" Text="Pause All" />
+                                    <DxButton CssClass="my-1 ms-2" RenderStyle="ButtonRenderStyle.Primary" Text="Cancel All" />
+                                    <DxButton CssClass="my-1 ms-2" RenderStyle="ButtonRenderStyle.Primary" Text="Close All" />
+                                    <DxButton CssClass="my-1 ms-2" RenderStyle="ButtonRenderStyle.Primary" Text="Cancel and Close All" />
+                                </div>
+                            </div>
+                        </Template>
+                    </DxGridLayoutItem>
+                    <DxGridLayoutItem Area="basket-execution-summary">
+                        <Template>
+                            <div class="gridlayout-content gridlayout-item" style="margin-top:5px">
+                                <SectionHeader>
+                                    Basket Execution Summary
+                                </SectionHeader>
+                                <DxGrid PageSize="12"
+                                        Data="@Orders"
+                                        ValidationEnabled="false"
+                                        ColumnResizeMode="GridColumnResizeMode.ColumnsContainer"
+                                        KeyboardNavigationEnabled="true">
+                                    <Columns>
+                                        <DxGridDataColumn FieldName="Account" Caption="Account" MinWidth="50" />
+                                        <DxGridDataColumn FieldName="Time" Caption="Time" DisplayFormat="HH:mm:ss" MinWidth="50" />
+                                        <DxGridDataColumn FieldName="Submitter" Caption="Submitter" MinWidth="50" />
+                                        <DxGridDataColumn FieldName="OrderRef" Caption="Order Ref" MinWidth="50" />
+                                        <DxGridDataColumn FieldName="Action" Caption="Action" MinWidth="50" />
+                                        <DxGridDataColumn FieldName="FinancialInstrument" Caption="Financial Instrument" MinWidth="50" />
+                                        <DxGridDataColumn FieldName="Symbol" Caption="Undr. Symbol Pt/CII" MinWidth="100" />
+                                        <DxGridDataColumn FieldName="Quantity" Caption="Quantity" MinWidth="50" DisplayFormat="N0" />
+                                        <DxGridDataColumn FieldName="Price" Caption="Price" MinWidth="50" DisplayFormat="N2" />
+                                        <DxGridDataColumn FieldName="Exchange" Caption="Exch." MinWidth="50" />
+                                        <DxGridDataColumn FieldName="Commission" Caption="Commission" MinWidth="50" DisplayFormat="N2" />
+                                        <DxGridDataColumn FieldName="ExternalUser" Caption="External User Id" MinWidth="50" />
+                                    </Columns>
+                                </DxGrid>
+                            </div>
+                        </Template>
+                    </DxGridLayoutItem>
+                </Items>
+            </DxGridLayout>
+        </DxLoadingPanel>
+    </div>
+</StrxrContainer>
+<ToastProvider />

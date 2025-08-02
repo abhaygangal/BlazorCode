@@ -1,0 +1,24 @@
+@using Strxr.Trader.Common
+@using Strxr.Trader.Blazor.Components.Pages.Authentication
+<LoginPage @ref="@_loginDialog" />
+<DxLoadingPanel @bind-Visible="LoadingPanelVisible"
+                IsContentBlocked="true"
+                ApplyBackgroundShading="false"
+                IndicatorAreaVisible="true"
+                IndicatorAnimationType="WaitIndicatorAnimationType.Spin"
+                Text="@LoadingPanelText">
+
+    <Router @ref="_routerElement" AppAssembly="@typeof(App).Assembly" AdditionalAssemblies="new[] { typeof(PriceLadder).Assembly }">
+        <Found Context="routeData">
+            <RouteView RouteData="@routeData" DefaultLayout="@typeof(MainLayout)" />
+            <FocusOnNavigate RouteData="@routeData" Selector="h1" />
+        </Found>
+        <NotFound>
+            <PageTitle>Not found</PageTitle>
+            <LayoutView Layout="@typeof(MainLayout)">
+                <p role="alert">Sorry, there's nothing at this address.</p>
+            </LayoutView>
+        </NotFound>
+    </Router>
+</DxLoadingPanel>
+<ToastProvider />

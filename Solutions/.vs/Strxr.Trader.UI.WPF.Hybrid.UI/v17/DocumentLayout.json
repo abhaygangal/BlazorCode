@@ -1,0 +1,2233 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\ST RXR\\UI Main\\ui\\Solutions\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C28AFECF-23D1-4DC0-9F9A-F34C747F63BD}|..\\Projects\\Strxr.Trader.Blazor.Components\\Strxr.Trader.Blazor.Components.csproj|c:\\st rxr\\ui main\\ui\\projects\\strxr.trader.blazor.components\\viewmodels\\strxrviewmodelbase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C28AFECF-23D1-4DC0-9F9A-F34C747F63BD}|..\\Projects\\Strxr.Trader.Blazor.Components\\Strxr.Trader.Blazor.Components.csproj|c:\\st rxr\\ui main\\ui\\projects\\strxr.trader.blazor.components\\trackablebase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A180186E-3A2D-4377-BE97-E4EC0234AEDF}|..\\Projects\\Strxr.Trader.Common\\Strxr.Trader.Common.csproj|c:\\st rxr\\ui main\\ui\\projects\\strxr.trader.common\\attributeshelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A180186E-3A2D-4377-BE97-E4EC0234AEDF}|..\\Projects\\Strxr.Trader.Common\\Strxr.Trader.Common.csproj|c:\\st rxr\\ui main\\ui\\projects\\strxr.trader.common\\trackable\\itrackable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C28AFECF-23D1-4DC0-9F9A-F34C747F63BD}|..\\Projects\\Strxr.Trader.Blazor.Components\\Strxr.Trader.Blazor.Components.csproj|c:\\st rxr\\ui main\\ui\\projects\\strxr.trader.blazor.components\\services\\httpextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A180186E-3A2D-4377-BE97-E4EC0234AEDF}|..\\Projects\\Strxr.Trader.Common\\Strxr.Trader.Common.csproj|c:\\st rxr\\ui main\\ui\\projects\\strxr.trader.common\\http\\responsemodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C28AFECF-23D1-4DC0-9F9A-F34C747F63BD}|..\\Projects\\Strxr.Trader.Blazor.Components\\Strxr.Trader.Blazor.Components.csproj|c:\\st rxr\\ui main\\ui\\projects\\strxr.trader.blazor.components\\services\\trading\\tradingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C28AFECF-23D1-4DC0-9F9A-F34C747F63BD}|..\\Projects\\Strxr.Trader.Blazor.Components\\Strxr.Trader.Blazor.Components.csproj|c:\\st rxr\\ui main\\ui\\projects\\strxr.trader.blazor.components\\services\\authentication\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A180186E-3A2D-4377-BE97-E4EC0234AEDF}|..\\Projects\\Strxr.Trader.Common\\Strxr.Trader.Common.csproj|c:\\st rxr\\ui main\\ui\\projects\\strxr.trader.common\\http\\servicemodels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A180186E-3A2D-4377-BE97-E4EC0234AEDF}|..\\Projects\\Strxr.Trader.Common\\Strxr.Trader.Common.csproj|c:\\st rxr\\ui main\\ui\\projects\\strxr.trader.common\\authentication\\customauthstateprovider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A180186E-3A2D-4377-BE97-E4EC0234AEDF}|..\\Projects\\Strxr.Trader.Common\\Strxr.Trader.Common.csproj|c:\\st rxr\\ui main\\ui\\projects\\strxr.trader.common\\excelservices\\csvdataservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A180186E-3A2D-4377-BE97-E4EC0234AEDF}|..\\Projects\\Strxr.Trader.Common\\Trader.Common.csproj|c:\\st rxr\\ui main\\ui\\projects\\strxr.trader.common\\navigation\\navigationdataattribute.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A180186E-3A2D-4377-BE97-E4EC0234AEDF}|..\\Projects\\Strxr.Trader.Common\\Strxr.Trader.Common.csproj|c:\\st rxr\\ui main\\ui\\projects\\strxr.trader.common\\navigation\\navigationhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A180186E-3A2D-4377-BE97-E4EC0234AEDF}|..\\Projects\\Strxr.Trader.Common\\Trader.Common.csproj|c:\\st rxr\\ui main\\ui\\projects\\strxr.trader.common\\navigation\\navmenuitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A180186E-3A2D-4377-BE97-E4EC0234AEDF}|..\\Projects\\Strxr.Trader.Common\\Trader.Common.csproj|c:\\st rxr\\ui main\\ui\\projects\\strxr.trader.common\\trader.common.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C28AFECF-23D1-4DC0-9F9A-F34C747F63BD}|..\\Projects\\Strxr.Trader.Blazor.Components\\Strxr.Trader.Blazor.Components.csproj|c:\\st rxr\\ui main\\ui\\projects\\strxr.trader.blazor.components\\components\\dialogs\\dialogservice.razor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C28AFECF-23D1-4DC0-9F9A-F34C747F63BD}|..\\Projects\\Strxr.Trader.Blazor.Components\\Strxr.Trader.Blazor.Components.csproj|c:\\st rxr\\ui main\\ui\\projects\\strxr.trader.blazor.components\\pages\\trader\\baskettrades.razor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C28AFECF-23D1-4DC0-9F9A-F34C747F63BD}|..\\Projects\\Strxr.Trader.Blazor.Components\\Strxr.Trader.Blazor.Components.csproj|c:\\st rxr\\ui main\\ui\\projects\\strxr.trader.blazor.components\\pages\\authentication\\loginpage.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C28AFECF-23D1-4DC0-9F9A-F34C747F63BD}|..\\Projects\\Strxr.Trader.Blazor.Components\\Strxr.Trader.Blazor.Components.csproj|c:\\st rxr\\ui main\\ui\\projects\\strxr.trader.blazor.components\\pages\\trader\\baskettrades.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C28AFECF-23D1-4DC0-9F9A-F34C747F63BD}|..\\Projects\\Strxr.Trader.Blazor.Components\\Strxr.Trader.Blazor.Components.csproj|c:\\st rxr\\ui main\\ui\\projects\\strxr.trader.blazor.components\\pages\\trader\\traderhome.razor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C28AFECF-23D1-4DC0-9F9A-F34C747F63BD}|..\\Projects\\Strxr.Trader.Blazor.Components\\Strxr.Trader.Blazor.Components.csproj|c:\\st rxr\\ui main\\ui\\projects\\strxr.trader.blazor.components\\pages\\trader\\traderhome.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A180186E-3A2D-4377-BE97-E4EC0234AEDF}|..\\Projects\\Strxr.Trader.Common\\Strxr.Trader.Common.csproj|c:\\st rxr\\ui main\\ui\\projects\\strxr.trader.common\\routing\\routeconstants.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C28AFECF-23D1-4DC0-9F9A-F34C747F63BD}|..\\Projects\\Strxr.Trader.Blazor.Components\\Strxr.Trader.Blazor.Components.csproj|c:\\st rxr\\ui main\\ui\\projects\\strxr.trader.blazor.components\\componentextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C28AFECF-23D1-4DC0-9F9A-F34C747F63BD}|..\\Projects\\Strxr.Trader.Blazor.Components\\Strxr.Trader.Blazor.Components.csproj|c:\\st rxr\\ui main\\ui\\projects\\strxr.trader.blazor.components\\strxrbasecomponent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C28AFECF-23D1-4DC0-9F9A-F34C747F63BD}|..\\Projects\\Strxr.Trader.Blazor.Components\\Strxr.Trader.Blazor.Components.csproj|c:\\st rxr\\ui main\\ui\\projects\\strxr.trader.blazor.components\\components\\strxrcontainer.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A180186E-3A2D-4377-BE97-E4EC0234AEDF}|..\\Projects\\Strxr.Trader.Common\\Strxr.Trader.Common.csproj|c:\\st rxr\\ui main\\ui\\projects\\strxr.trader.common\\trackable\\trackattribute.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A180186E-3A2D-4377-BE97-E4EC0234AEDF}|..\\Projects\\Strxr.Trader.Common\\Strxr.Trader.Common.csproj|c:\\st rxr\\ui main\\ui\\projects\\strxr.trader.common\\interfaces\\iapplicationstate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A180186E-3A2D-4377-BE97-E4EC0234AEDF}|..\\Projects\\Strxr.Trader.Common\\Strxr.Trader.Common.csproj|c:\\st rxr\\ui main\\ui\\projects\\strxr.trader.common\\routing\\routinghelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{097CA401-7699-45E0-B78B-4BCFD875C141}|..\\Projects\\Strxr.Trader.WPF.Hybrid\\Strxr.Trader.WPF.Hybrid.csproj|c:\\st rxr\\ui main\\ui\\projects\\strxr.trader.wpf.hybrid\\config\\development\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{097CA401-7699-45E0-B78B-4BCFD875C141}|..\\Projects\\Strxr.Trader.WPF.Hybrid\\Strxr.Trader.WPF.Hybrid.csproj|c:\\st rxr\\ui main\\ui\\projects\\strxr.trader.wpf.hybrid\\layout\\mainlayout.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{097CA401-7699-45E0-B78B-4BCFD875C141}|..\\Projects\\Strxr.Trader.WPF.Hybrid\\Strxr.Trader.WPF.Hybrid.csproj|c:\\st rxr\\ui main\\ui\\projects\\strxr.trader.wpf.hybrid\\layout\\navmenu.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C28AFECF-23D1-4DC0-9F9A-F34C747F63BD}|..\\Projects\\Strxr.Trader.Blazor.Components\\Strxr.Trader.Blazor.Components.csproj|c:\\st rxr\\ui main\\ui\\projects\\strxr.trader.blazor.components\\viewmodels\\trading\\basketviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C28AFECF-23D1-4DC0-9F9A-F34C747F63BD}|..\\Projects\\Strxr.Trader.Blazor.Components\\Strxr.Trader.Blazor.Components.csproj|c:\\st rxr\\ui main\\ui\\projects\\strxr.trader.blazor.components\\services\\cache\\cachedataprovider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{097CA401-7699-45E0-B78B-4BCFD875C141}|..\\Projects\\Strxr.Trader.WPF.Hybrid\\Strxr.Trader.WPF.Hybrid.csproj|c:\\st rxr\\ui main\\ui\\projects\\strxr.trader.wpf.hybrid\\webviewcontainerfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{097CA401-7699-45E0-B78B-4BCFD875C141}|..\\Projects\\Strxr.Trader.WPF.Hybrid\\Strxr.Trader.WPF.Hybrid.csproj|c:\\st rxr\\ui main\\ui\\projects\\strxr.trader.wpf.hybrid\\persistence\\custompanel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{097CA401-7699-45E0-B78B-4BCFD875C141}|..\\Projects\\Strxr.Trader.WPF.Hybrid\\Strxr.Trader.WPF.Hybrid.csproj|c:\\st rxr\\ui main\\ui\\projects\\strxr.trader.wpf.hybrid\\iwebviewcontainerfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{097CA401-7699-45E0-B78B-4BCFD875C141}|..\\Projects\\Strxr.Trader.WPF.Hybrid\\Strxr.Trader.WPF.Hybrid.csproj|c:\\st rxr\\ui main\\ui\\projects\\strxr.trader.wpf.hybrid\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{097CA401-7699-45E0-B78B-4BCFD875C141}|..\\Projects\\Strxr.Trader.WPF.Hybrid\\Strxr.Trader.WPF.Hybrid.csproj|c:\\st rxr\\ui main\\ui\\projects\\strxr.trader.wpf.hybrid\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{097CA401-7699-45E0-B78B-4BCFD875C141}|..\\Projects\\Strxr.Trader.WPF.Hybrid\\Strxr.Trader.WPF.Hybrid.csproj|c:\\st rxr\\ui main\\ui\\projects\\strxr.trader.wpf.hybrid\\webviewcontainer.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A180186E-3A2D-4377-BE97-E4EC0234AEDF}|..\\Projects\\Strxr.Trader.Common\\Strxr.Trader.Common.csproj|c:\\st rxr\\ui main\\ui\\projects\\strxr.trader.common\\helpers\\localstoragehelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{097CA401-7699-45E0-B78B-4BCFD875C141}|..\\Projects\\Strxr.Trader.WPF.Hybrid\\Strxr.Trader.WPF.Hybrid.csproj|c:\\st rxr\\ui main\\ui\\projects\\strxr.trader.wpf.hybrid\\apphome.razor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{097CA401-7699-45E0-B78B-4BCFD875C141}|..\\Projects\\Strxr.Trader.WPF.Hybrid\\Strxr.Trader.WPF.Hybrid.csproj|c:\\st rxr\\ui main\\ui\\projects\\strxr.trader.wpf.hybrid\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{097CA401-7699-45E0-B78B-4BCFD875C141}|..\\Projects\\Strxr.Trader.WPF.Hybrid\\Strxr.Trader.WPF.Hybrid.csproj|c:\\st rxr\\ui main\\ui\\projects\\strxr.trader.wpf.hybrid\\properties\\publishprofiles\\folderprofile.pubxml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34F2B90A-6182-4292-9C08-BFBD501319C4}|..\\Projects\\Strxr.Trader.WPF\\Strxr.Trader.WPF.csproj|c:\\st rxr\\ui main\\ui\\projects\\strxr.trader.wpf\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C28AFECF-23D1-4DC0-9F9A-F34C747F63BD}|..\\Projects\\Strxr.Trader.Blazor.Components\\Strxr.Trader.Blazor.Components.csproj|c:\\st rxr\\ui main\\ui\\projects\\strxr.trader.blazor.components\\services\\kafka\\optionchainsforsymbolconsumer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C28AFECF-23D1-4DC0-9F9A-F34C747F63BD}|..\\Projects\\Strxr.Trader.Blazor.Components\\Strxr.Trader.Blazor.Components.csproj|c:\\st rxr\\ui main\\ui\\projects\\strxr.trader.blazor.components\\services\\cache\\optionchaincacheprovider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C28AFECF-23D1-4DC0-9F9A-F34C747F63BD}|..\\Projects\\Strxr.Trader.Blazor.Components\\Strxr.Trader.Blazor.Components.csproj|c:\\st rxr\\ui main\\ui\\projects\\strxr.trader.blazor.components\\services\\cache\\icachedata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C28AFECF-23D1-4DC0-9F9A-F34C747F63BD}|..\\Projects\\Strxr.Trader.Blazor.Components\\Strxr.Trader.Blazor.Components.csproj|c:\\st rxr\\ui main\\ui\\projects\\strxr.trader.blazor.components\\viewmodels\\trading\\basketconstants.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C28AFECF-23D1-4DC0-9F9A-F34C747F63BD}|..\\Projects\\Strxr.Trader.Blazor.Components\\Strxr.Trader.Blazor.Components.csproj|c:\\st rxr\\ui main\\ui\\projects\\strxr.trader.blazor.components\\services\\trading\\basketordersservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C28AFECF-23D1-4DC0-9F9A-F34C747F63BD}|..\\Projects\\Strxr.Trader.Blazor.Components\\Strxr.Trader.Blazor.Components.csproj|c:\\st rxr\\ui main\\ui\\projects\\strxr.trader.blazor.components\\pages\\authentication\\loginpage.razor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{097CA401-7699-45E0-B78B-4BCFD875C141}|..\\Projects\\Strxr.Trader.WPF.Hybrid\\Strxr.Trader.WPF.Hybrid.csproj|c:\\st rxr\\ui main\\ui\\projects\\strxr.trader.wpf.hybrid\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{097CA401-7699-45E0-B78B-4BCFD875C141}|..\\Projects\\Strxr.Trader.WPF.Hybrid\\Strxr.Trader.WPF.Hybrid.csproj|c:\\st rxr\\ui main\\ui\\projects\\strxr.trader.wpf.hybrid\\strxr.trader.wpf.hybrid.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{097CA401-7699-45E0-B78B-4BCFD875C141}|..\\Projects\\Strxr.Trader.WPF.Hybrid\\Strxr.Trader.WPF.Hybrid.csproj|c:\\st rxr\\ui main\\ui\\projects\\strxr.trader.wpf.hybrid\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{097CA401-7699-45E0-B78B-4BCFD875C141}|..\\Projects\\Strxr.Trader.WPF.Hybrid\\Strxr.Trader.WPF.Hybrid.csproj|c:\\st rxr\\ui main\\ui\\projects\\strxr.trader.wpf.hybrid\\config\\production\\apiconfig.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{097CA401-7699-45E0-B78B-4BCFD875C141}|..\\Projects\\Strxr.Trader.WPF.Hybrid\\Strxr.Trader.WPF.Hybrid.csproj|c:\\st rxr\\ui main\\ui\\projects\\strxr.trader.wpf.hybrid\\config\\development\\apiconfig.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{097CA401-7699-45E0-B78B-4BCFD875C141}|..\\Projects\\Strxr.Trader.WPF.Hybrid\\Strxr.Trader.WPF.Hybrid.csproj|c:\\st rxr\\ui main\\ui\\projects\\strxr.trader.wpf.hybrid\\copyconfigfiles.ps1||{3B902123-F8A7-4915-9F01-361F908088D0}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C28AFECF-23D1-4DC0-9F9A-F34C747F63BD}|..\\Projects\\Strxr.Trader.Blazor.Components\\Strxr.Trader.Blazor.Components.csproj|c:\\st rxr\\ui main\\ui\\projects\\strxr.trader.blazor.components\\viewmodels\\trading\\optionchainviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C28AFECF-23D1-4DC0-9F9A-F34C747F63BD}|..\\Projects\\Strxr.Trader.Blazor.Components\\Strxr.Trader.Blazor.Components.csproj|c:\\st rxr\\ui main\\ui\\projects\\strxr.trader.blazor.components\\services\\endpoints.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C28AFECF-23D1-4DC0-9F9A-F34C747F63BD}|..\\Projects\\Strxr.Trader.Blazor.Components\\Strxr.Trader.Blazor.Components.csproj|c:\\st rxr\\ui main\\ui\\projects\\strxr.trader.blazor.components\\services\\httputils.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C28AFECF-23D1-4DC0-9F9A-F34C747F63BD}|..\\Projects\\Strxr.Trader.Blazor.Components\\Strxr.Trader.Blazor.Components.csproj|c:\\st rxr\\ui main\\ui\\projects\\strxr.trader.blazor.components\\viewmodels\\viewmodelextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C28AFECF-23D1-4DC0-9F9A-F34C747F63BD}|..\\Projects\\Strxr.Trader.Blazor.Components\\Strxr.Trader.Blazor.Components.csproj|c:\\st rxr\\ui main\\ui\\projects\\strxr.trader.blazor.components\\_imports.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C28AFECF-23D1-4DC0-9F9A-F34C747F63BD}|..\\Projects\\Strxr.Trader.Blazor.Components\\Strxr.Trader.Blazor.Components.csproj|c:\\st rxr\\ui main\\ui\\projects\\strxr.trader.blazor.components\\models\\strxrmodelbase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C28AFECF-23D1-4DC0-9F9A-F34C747F63BD}|..\\Projects\\Strxr.Trader.Blazor.Components\\Strxr.Trader.Blazor.Components.csproj|c:\\st rxr\\ui main\\ui\\projects\\strxr.trader.blazor.components\\components\\customvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C28AFECF-23D1-4DC0-9F9A-F34C747F63BD}|..\\Projects\\Strxr.Trader.Blazor.Components\\Strxr.Trader.Blazor.Components.csproj|c:\\st rxr\\ui main\\ui\\projects\\strxr.trader.blazor.components\\models\\trading\\ordermodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C28AFECF-23D1-4DC0-9F9A-F34C747F63BD}|..\\Projects\\Strxr.Trader.Blazor.Components\\Strxr.Trader.Blazor.Components.csproj|c:\\st rxr\\ui main\\ui\\projects\\strxr.trader.blazor.components\\viewmodels\\trading\\orderviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C28AFECF-23D1-4DC0-9F9A-F34C747F63BD}|..\\Projects\\Strxr.Trader.Blazor.Components\\Strxr.Trader.Blazor.Components.csproj|c:\\st rxr\\ui main\\ui\\projects\\strxr.trader.blazor.components\\models\\trading\\basketmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A180186E-3A2D-4377-BE97-E4EC0234AEDF}|..\\Projects\\Strxr.Trader.Common\\Strxr.Trader.Common.csproj|c:\\st rxr\\ui main\\ui\\projects\\strxr.trader.common\\applicationstate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C28AFECF-23D1-4DC0-9F9A-F34C747F63BD}|..\\Projects\\Strxr.Trader.Blazor.Components\\Strxr.Trader.Blazor.Components.csproj|c:\\st rxr\\ui main\\ui\\projects\\strxr.trader.blazor.components\\components\\buysellbutton.razor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C28AFECF-23D1-4DC0-9F9A-F34C747F63BD}|..\\Projects\\Strxr.Trader.Blazor.Components\\Strxr.Trader.Blazor.Components.csproj|c:\\st rxr\\ui main\\ui\\projects\\strxr.trader.blazor.components\\components\\dataactionbutton.razor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C28AFECF-23D1-4DC0-9F9A-F34C747F63BD}|..\\Projects\\Strxr.Trader.Blazor.Components\\Strxr.Trader.Blazor.Components.csproj|c:\\st rxr\\ui main\\ui\\projects\\strxr.trader.blazor.components\\services\\cache\\datastore\\marketdatastore.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C28AFECF-23D1-4DC0-9F9A-F34C747F63BD}|..\\Projects\\Strxr.Trader.Blazor.Components\\Strxr.Trader.Blazor.Components.csproj|c:\\st rxr\\ui main\\ui\\projects\\strxr.trader.blazor.components\\services\\kafka\\optionchainmarketdataconsumer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C28AFECF-23D1-4DC0-9F9A-F34C747F63BD}|..\\Projects\\Strxr.Trader.Blazor.Components\\Strxr.Trader.Blazor.Components.csproj|c:\\st rxr\\ui main\\ui\\projects\\strxr.trader.blazor.components\\services\\kafka\\stockmarketdataconsumer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C28AFECF-23D1-4DC0-9F9A-F34C747F63BD}|..\\Projects\\Strxr.Trader.Blazor.Components\\Strxr.Trader.Blazor.Components.csproj|c:\\st rxr\\ui main\\ui\\projects\\strxr.trader.blazor.components\\services\\cache\\datastore\\marketdatahelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A180186E-3A2D-4377-BE97-E4EC0234AEDF}|..\\Projects\\Strxr.Trader.Common\\Strxr.Trader.Common.csproj|c:\\st rxr\\ui main\\ui\\projects\\strxr.trader.common\\eventaggregator\\appevent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C28AFECF-23D1-4DC0-9F9A-F34C747F63BD}|..\\Projects\\Strxr.Trader.Blazor.Components\\Strxr.Trader.Blazor.Components.csproj|c:\\st rxr\\ui main\\ui\\projects\\strxr.trader.blazor.components\\services\\cache\\datastore\\optionsmarketdatastore.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C28AFECF-23D1-4DC0-9F9A-F34C747F63BD}|..\\Projects\\Strxr.Trader.Blazor.Components\\Strxr.Trader.Blazor.Components.csproj|c:\\st rxr\\ui main\\ui\\projects\\strxr.trader.blazor.components\\models\\trading\\optioncontractdetailsmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C28AFECF-23D1-4DC0-9F9A-F34C747F63BD}|..\\Projects\\Strxr.Trader.Blazor.Components\\Strxr.Trader.Blazor.Components.csproj|c:\\st rxr\\ui main\\ui\\projects\\strxr.trader.blazor.components\\services\\kafka\\kafkaconnectionmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{097CA401-7699-45E0-B78B-4BCFD875C141}|..\\Projects\\Strxr.Trader.WPF.Hybrid\\Strxr.Trader.WPF.Hybrid.csproj|c:\\st rxr\\ui main\\ui\\projects\\strxr.trader.wpf.hybrid\\serviceregistrationextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C28AFECF-23D1-4DC0-9F9A-F34C747F63BD}|..\\Projects\\Strxr.Trader.Blazor.Components\\Strxr.Trader.Blazor.Components.csproj|c:\\st rxr\\ui main\\ui\\projects\\strxr.trader.blazor.components\\services\\kafka\\kafkaconsumerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C28AFECF-23D1-4DC0-9F9A-F34C747F63BD}|..\\Projects\\Strxr.Trader.Blazor.Components\\Strxr.Trader.Blazor.Components.csproj|c:\\st rxr\\ui main\\ui\\projects\\strxr.trader.blazor.components\\services\\kafka\\kafkaconsumerfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C28AFECF-23D1-4DC0-9F9A-F34C747F63BD}|..\\Projects\\Strxr.Trader.Blazor.Components\\Strxr.Trader.Blazor.Components.csproj|c:\\st rxr\\ui main\\ui\\projects\\strxr.trader.blazor.components\\components\\trading\\optionchainsviewer.razor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C28AFECF-23D1-4DC0-9F9A-F34C747F63BD}|..\\Projects\\Strxr.Trader.Blazor.Components\\Strxr.Trader.Blazor.Components.csproj|c:\\st rxr\\ui main\\ui\\projects\\strxr.trader.blazor.components\\components\\trading\\optionchainsviewer.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C28AFECF-23D1-4DC0-9F9A-F34C747F63BD}|..\\Projects\\Strxr.Trader.Blazor.Components\\Strxr.Trader.Blazor.Components.csproj|c:\\st rxr\\ui main\\ui\\projects\\strxr.trader.blazor.components\\components\\dataactionbutton.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C28AFECF-23D1-4DC0-9F9A-F34C747F63BD}|..\\Projects\\Strxr.Trader.Blazor.Components\\Strxr.Trader.Blazor.Components.csproj|c:\\st rxr\\ui main\\ui\\projects\\strxr.trader.blazor.components\\components\\buysellbutton.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C28AFECF-23D1-4DC0-9F9A-F34C747F63BD}|..\\Projects\\Strxr.Trader.Blazor.Components\\Strxr.Trader.Blazor.Components.csproj|c:\\st rxr\\ui main\\ui\\projects\\strxr.trader.blazor.components\\components\\commandbutton.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{097CA401-7699-45E0-B78B-4BCFD875C141}|..\\Projects\\Strxr.Trader.WPF.Hybrid\\Strxr.Trader.WPF.Hybrid.csproj|c:\\st rxr\\ui main\\ui\\projects\\strxr.trader.wpf.hybrid\\apphome.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A180186E-3A2D-4377-BE97-E4EC0234AEDF}|..\\Projects\\Strxr.Trader.Common\\Strxr.Trader.Common.csproj|c:\\st rxr\\ui main\\ui\\projects\\strxr.trader.common\\appconstants.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A180186E-3A2D-4377-BE97-E4EC0234AEDF}|..\\Projects\\Strxr.Trader.Common\\Strxr.Trader.Common.csproj|c:\\st rxr\\ui main\\ui\\projects\\strxr.trader.common\\collections\\observabledictionarycollection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A180186E-3A2D-4377-BE97-E4EC0234AEDF}|..\\Projects\\Strxr.Trader.Common\\Strxr.Trader.Common.csproj|c:\\st rxr\\ui main\\ui\\projects\\strxr.trader.common\\utils.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A180186E-3A2D-4377-BE97-E4EC0234AEDF}|..\\Projects\\Strxr.Trader.Common\\Strxr.Trader.Common.csproj|c:\\st rxr\\ui main\\ui\\projects\\strxr.trader.common\\global.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C28AFECF-23D1-4DC0-9F9A-F34C747F63BD}|..\\Projects\\Strxr.Trader.Blazor.Components\\Strxr.Trader.Blazor.Components.csproj|c:\\st rxr\\ui main\\ui\\projects\\strxr.trader.blazor.components\\viewmodels\\trading\\optionselectorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C28AFECF-23D1-4DC0-9F9A-F34C747F63BD}|..\\Projects\\Strxr.Trader.Blazor.Components\\Strxr.Trader.Blazor.Components.csproj|c:\\st rxr\\ui main\\ui\\projects\\strxr.trader.blazor.components\\viewmodels\\trading\\baskettopicconnector.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A180186E-3A2D-4377-BE97-E4EC0234AEDF}|..\\Projects\\Strxr.Trader.Common\\Strxr.Trader.Common.csproj|c:\\st rxr\\ui main\\ui\\projects\\strxr.trader.common\\interfaces\\itradingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A180186E-3A2D-4377-BE97-E4EC0234AEDF}|..\\Projects\\Strxr.Trader.Common\\Strxr.Trader.Common.csproj|c:\\st rxr\\ui main\\ui\\projects\\strxr.trader.common\\interfaces\\iserviceshelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A180186E-3A2D-4377-BE97-E4EC0234AEDF}|..\\Projects\\Strxr.Trader.Common\\Strxr.Trader.Common.csproj|c:\\st rxr\\ui main\\ui\\projects\\strxr.trader.common\\commonstatichelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C28AFECF-23D1-4DC0-9F9A-F34C747F63BD}|..\\Projects\\Strxr.Trader.Blazor.Components\\Strxr.Trader.Blazor.Components.csproj|c:\\st rxr\\ui main\\ui\\projects\\strxr.trader.blazor.components\\services\\staticdata\\staticdatastore.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C28AFECF-23D1-4DC0-9F9A-F34C747F63BD}|..\\Projects\\Strxr.Trader.Blazor.Components\\Strxr.Trader.Blazor.Components.csproj|c:\\st rxr\\ui main\\ui\\projects\\strxr.trader.blazor.components\\services\\staticdata\\staticdataservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A180186E-3A2D-4377-BE97-E4EC0234AEDF}|..\\Projects\\Strxr.Trader.Common\\Strxr.Trader.Common.csproj|c:\\st rxr\\ui main\\ui\\projects\\strxr.trader.common\\json\\jsonpropertynameonlyconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C28AFECF-23D1-4DC0-9F9A-F34C747F63BD}|..\\Projects\\Strxr.Trader.Blazor.Components\\Strxr.Trader.Blazor.Components.csproj|c:\\st rxr\\ui main\\ui\\projects\\strxr.trader.blazor.components\\viewmodels\\validators\\basketordervalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C28AFECF-23D1-4DC0-9F9A-F34C747F63BD}|..\\Projects\\Strxr.Trader.Blazor.Components\\Strxr.Trader.Blazor.Components.csproj|c:\\st rxr\\ui main\\ui\\projects\\strxr.trader.blazor.components\\models\\trading\\tradingservicemodels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C28AFECF-23D1-4DC0-9F9A-F34C747F63BD}|..\\Projects\\Strxr.Trader.Blazor.Components\\Strxr.Trader.Blazor.Components.csproj|c:\\st rxr\\ui main\\ui\\projects\\strxr.trader.blazor.components\\models\\trading\\basketorderservicemodels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C28AFECF-23D1-4DC0-9F9A-F34C747F63BD}|..\\Projects\\Strxr.Trader.Blazor.Components\\Strxr.Trader.Blazor.Components.csproj|c:\\st rxr\\ui main\\ui\\projects\\strxr.trader.blazor.components\\strxr.trader.blazor.components.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C28AFECF-23D1-4DC0-9F9A-F34C747F63BD}|..\\Projects\\Strxr.Trader.Blazor.Components\\Strxr.Trader.Blazor.Components.csproj|c:\\st rxr\\ui main\\ui\\projects\\strxr.trader.blazor.components\\viewmodels\\validators\\loginvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A180186E-3A2D-4377-BE97-E4EC0234AEDF}|..\\Projects\\Strxr.Trader.Common\\Strxr.Trader.Common.csproj|c:\\st rxr\\ui main\\ui\\projects\\strxr.trader.common\\json\\unixticksdatetimeconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A180186E-3A2D-4377-BE97-E4EC0234AEDF}|..\\Projects\\Strxr.Trader.Common\\Strxr.Trader.Common.csproj|c:\\st rxr\\ui main\\ui\\projects\\strxr.trader.common\\json\\booleanynconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C28AFECF-23D1-4DC0-9F9A-F34C747F63BD}|..\\Projects\\Strxr.Trader.Blazor.Components\\Strxr.Trader.Blazor.Components.csproj|c:\\st rxr\\ui main\\ui\\projects\\strxr.trader.blazor.components\\services\\staticdata\\resolvedsymbols.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A180186E-3A2D-4377-BE97-E4EC0234AEDF}|..\\Projects\\Strxr.Trader.Common\\Strxr.Trader.Common.csproj|c:\\st rxr\\ui main\\ui\\projects\\strxr.trader.common\\helpers\\factoryhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C28AFECF-23D1-4DC0-9F9A-F34C747F63BD}|..\\Projects\\Strxr.Trader.Blazor.Components\\Strxr.Trader.Blazor.Components.csproj|c:\\st rxr\\ui main\\ui\\projects\\strxr.trader.blazor.components\\viewmodels\\authentication\\loginviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C28AFECF-23D1-4DC0-9F9A-F34C747F63BD}|..\\Projects\\Strxr.Trader.Blazor.Components\\Strxr.Trader.Blazor.Components.csproj|c:\\st rxr\\ui main\\ui\\projects\\strxr.trader.blazor.components\\models\\staticdata\\dbenums.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A180186E-3A2D-4377-BE97-E4EC0234AEDF}|..\\Projects\\Strxr.Trader.Common\\Strxr.Trader.Common.csproj|c:\\st rxr\\ui main\\ui\\projects\\strxr.trader.common\\serviceshelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C28AFECF-23D1-4DC0-9F9A-F34C747F63BD}|..\\Projects\\Strxr.Trader.Blazor.Components\\Strxr.Trader.Blazor.Components.csproj|c:\\st rxr\\ui main\\ui\\projects\\strxr.trader.blazor.components\\components\\updownindicator.razor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C28AFECF-23D1-4DC0-9F9A-F34C747F63BD}|..\\Projects\\Strxr.Trader.Blazor.Components\\Strxr.Trader.Blazor.Components.csproj|c:\\st rxr\\ui main\\ui\\projects\\strxr.trader.blazor.components\\components\\commandbutton.razor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A180186E-3A2D-4377-BE97-E4EC0234AEDF}|..\\Projects\\Strxr.Trader.Common\\Strxr.Trader.Common.csproj|c:\\st rxr\\ui main\\ui\\projects\\strxr.trader.common\\helpers\\enumconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A180186E-3A2D-4377-BE97-E4EC0234AEDF}|..\\Projects\\Strxr.Trader.Common\\Strxr.Trader.Common.csproj|c:\\st rxr\\ui main\\ui\\projects\\strxr.trader.common\\apiconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C28AFECF-23D1-4DC0-9F9A-F34C747F63BD}|..\\Projects\\Strxr.Trader.Blazor.Components\\Strxr.Trader.Blazor.Components.csproj|c:\\st rxr\\ui main\\ui\\projects\\strxr.trader.blazor.components\\components\\toastprovider.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C28AFECF-23D1-4DC0-9F9A-F34C747F63BD}|..\\Projects\\Strxr.Trader.Blazor.Components\\Strxr.Trader.Blazor.Components.csproj|c:\\st rxr\\ui main\\ui\\projects\\strxr.trader.blazor.components\\pages\\closingpage.razor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C28AFECF-23D1-4DC0-9F9A-F34C747F63BD}|..\\Projects\\Strxr.Trader.Blazor.Components\\Strxr.Trader.Blazor.Components.csproj|c:\\st rxr\\ui main\\ui\\projects\\strxr.trader.blazor.components\\components\\priceladder.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C28AFECF-23D1-4DC0-9F9A-F34C747F63BD}|..\\Projects\\Strxr.Trader.Blazor.Components\\Strxr.Trader.Blazor.Components.csproj|c:\\st rxr\\ui main\\ui\\projects\\strxr.trader.blazor.components\\pages\\closingpage.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{097CA401-7699-45E0-B78B-4BCFD875C141}|..\\Projects\\Strxr.Trader.WPF.Hybrid\\Strxr.Trader.WPF.Hybrid.csproj|c:\\st rxr\\ui main\\ui\\projects\\strxr.trader.wpf.hybrid\\wwwroot\\css\\mystyles.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{097CA401-7699-45E0-B78B-4BCFD875C141}|..\\Projects\\Strxr.Trader.WPF.Hybrid\\Strxr.Trader.WPF.Hybrid.csproj|c:\\st rxr\\ui main\\ui\\projects\\strxr.trader.wpf.hybrid\\wwwroot\\index.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\abhay\\AppData\\Local\\Temp\\.vsdbgsrc\\b3ab4fb85b206f2413edb729cada949a41704b6f8655f0c544f8427c6a3a5c21\\Task.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C28AFECF-23D1-4DC0-9F9A-F34C747F63BD}|..\\Projects\\Strxr.Trader.Blazor.Components\\Strxr.Trader.Blazor.Components.csproj|c:\\st rxr\\ui main\\ui\\projects\\strxr.trader.blazor.components\\examplejsinterop.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C28AFECF-23D1-4DC0-9F9A-F34C747F63BD}|..\\Projects\\Strxr.Trader.Blazor.Components\\Strxr.Trader.Blazor.Components.csproj|c:\\st rxr\\ui main\\ui\\projects\\strxr.trader.blazor.components\\components\\dialogs\\dialogservice.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{097CA401-7699-45E0-B78B-4BCFD875C141}|..\\Projects\\Strxr.Trader.WPF.Hybrid\\Strxr.Trader.WPF.Hybrid.csproj|c:\\st rxr\\ui main\\ui\\projects\\strxr.trader.wpf.hybrid\\config\\staging\\apiconfig.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A180186E-3A2D-4377-BE97-E4EC0234AEDF}|..\\Projects\\Strxr.Trader.Common\\Strxr.Trader.Common.csproj|c:\\st rxr\\ui main\\ui\\projects\\strxr.trader.common\\appsettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DDB14579-F423-480B-862B-FA039879D16D}|..\\Projects\\Strxr.Trader.Platform.WPF\\Strxr.Trader.Platform.WPF.csproj|c:\\st rxr\\ui main\\ui\\projects\\strxr.trader.platform.wpf\\fileservices\\filedialogservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Program Files\\dotnet\\sdk\\8.0.205\\Sdks\\Microsoft.NET.Sdk\\targets\\Microsoft.NET.Sdk.DefaultItems.Shared.targets||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{097CA401-7699-45E0-B78B-4BCFD875C141}|..\\Projects\\Strxr.Trader.WPF.Hybrid\\Strxr.Trader.WPF.Hybrid.csproj|c:\\st rxr\\ui main\\ui\\projects\\strxr.trader.wpf.hybrid\\wwwroot\\css\\app.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A180186E-3A2D-4377-BE97-E4EC0234AEDF}|..\\Projects\\Strxr.Trader.Common\\Strxr.Trader.Common.csproj|c:\\st rxr\\ui main\\ui\\projects\\strxr.trader.common\\interfaces\\ikeyprovider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.Models\\ServiceModels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.Models\\Trading\\TradingServiceModels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.Models\\Trading\\BasketOrderServiceModels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.Models\\StrxrModelBase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.Models\\Strxr.Trader.Client.Services.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.Models\\Authentication\\AuthService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.Models\\Trading\\BasketOrdersService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.Models\\HttpExtensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.Models\\HttpUtils.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.Models\\StaticData\\StaticDataService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.Models\\Models\\Http\\ResponseModel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ResponseModel.cs",
+              "DocumentMoniker": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.Common\\Http\\ResponseModel.cs",
+              "RelativeDocumentMoniker": "..\\Projects\\Strxr.Trader.Common\\Http\\ResponseModel.cs",
+              "ToolTip": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.Common\\Http\\ResponseModel.cs",
+              "RelativeToolTip": "..\\Projects\\Strxr.Trader.Common\\Http\\ResponseModel.cs",
+              "ViewState": "AQIAAAUAAAAAAAAAAAAnwBMAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-06T13:25:59.523Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "TradingService.cs",
+              "DocumentMoniker": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.Blazor.Components\\Services\\Trading\\TradingService.cs",
+              "RelativeDocumentMoniker": "..\\Projects\\Strxr.Trader.Blazor.Components\\Services\\Trading\\TradingService.cs",
+              "ToolTip": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.Blazor.Components\\Services\\Trading\\TradingService.cs",
+              "RelativeToolTip": "..\\Projects\\Strxr.Trader.Blazor.Components\\Services\\Trading\\TradingService.cs",
+              "ViewState": "AQIAABQBAAAAAAAAAAAuwB4BAAAWAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-24T18:24:18.769Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "HttpExtensions.cs",
+              "DocumentMoniker": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.Blazor.Components\\Services\\HttpExtensions.cs",
+              "RelativeDocumentMoniker": "..\\Projects\\Strxr.Trader.Blazor.Components\\Services\\HttpExtensions.cs",
+              "ToolTip": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.Blazor.Components\\Services\\HttpExtensions.cs",
+              "RelativeToolTip": "..\\Projects\\Strxr.Trader.Blazor.Components\\Services\\HttpExtensions.cs",
+              "ViewState": "AQIAABkAAAAAAAAAAAAQwD8AAABCAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-24T18:25:19.633Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ITrackable.cs",
+              "DocumentMoniker": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.Common\\Trackable\\ITrackable.cs",
+              "RelativeDocumentMoniker": "..\\Projects\\Strxr.Trader.Common\\Trackable\\ITrackable.cs",
+              "ToolTip": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.Common\\Trackable\\ITrackable.cs",
+              "RelativeToolTip": "..\\Projects\\Strxr.Trader.Common\\Trackable\\ITrackable.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAsAAAAXAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-15T20:50:02.59Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "TrackableBase.cs",
+              "DocumentMoniker": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.Blazor.Components\\TrackableBase.cs",
+              "RelativeDocumentMoniker": "..\\Projects\\Strxr.Trader.Blazor.Components\\TrackableBase.cs",
+              "ToolTip": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.Blazor.Components\\TrackableBase.cs",
+              "RelativeToolTip": "..\\Projects\\Strxr.Trader.Blazor.Components\\TrackableBase.cs",
+              "ViewState": "AQIAAAMAAAAAAAAAAAAAAAoAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-25T20:30:06.234Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AttributesHelper.cs",
+              "DocumentMoniker": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.Common\\AttributesHelper.cs",
+              "RelativeDocumentMoniker": "..\\Projects\\Strxr.Trader.Common\\AttributesHelper.cs",
+              "ToolTip": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.Common\\AttributesHelper.cs",
+              "RelativeToolTip": "..\\Projects\\Strxr.Trader.Common\\AttributesHelper.cs",
+              "ViewState": "AQIAAAMAAAAAAAAAAAAuwBQAAAA8AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-15T20:58:15.04Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "StrxrViewModelBase.cs",
+              "DocumentMoniker": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.Blazor.Components\\ViewModels\\StrxrViewModelBase.cs",
+              "RelativeDocumentMoniker": "..\\Projects\\Strxr.Trader.Blazor.Components\\ViewModels\\StrxrViewModelBase.cs",
+              "ToolTip": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.Blazor.Components\\ViewModels\\StrxrViewModelBase.cs",
+              "RelativeToolTip": "..\\Projects\\Strxr.Trader.Blazor.Components\\ViewModels\\StrxrViewModelBase.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA4AAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-24T18:28:49.744Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "AuthService.cs",
+              "DocumentMoniker": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.Blazor.Components\\Services\\Authentication\\AuthService.cs",
+              "RelativeDocumentMoniker": "..\\Projects\\Strxr.Trader.Blazor.Components\\Services\\Authentication\\AuthService.cs",
+              "ToolTip": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.Blazor.Components\\Services\\Authentication\\AuthService.cs",
+              "RelativeToolTip": "..\\Projects\\Strxr.Trader.Blazor.Components\\Services\\Authentication\\AuthService.cs",
+              "ViewState": "AQIAAAEAAAAAAAAAAAAcwA4AAAAaAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-24T18:17:38.733Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ServiceModels.cs",
+              "DocumentMoniker": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.Common\\Http\\ServiceModels.cs",
+              "RelativeDocumentMoniker": "..\\Projects\\Strxr.Trader.Common\\Http\\ServiceModels.cs",
+              "ToolTip": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.Common\\Http\\ServiceModels.cs",
+              "RelativeToolTip": "..\\Projects\\Strxr.Trader.Common\\Http\\ServiceModels.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA4AAAAtAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-06T13:25:08.102Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "CustomAuthStateProvider.cs",
+              "DocumentMoniker": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.Common\\Authentication\\CustomAuthStateProvider.cs",
+              "RelativeDocumentMoniker": "..\\Projects\\Strxr.Trader.Common\\Authentication\\CustomAuthStateProvider.cs",
+              "ToolTip": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.Common\\Authentication\\CustomAuthStateProvider.cs",
+              "RelativeToolTip": "..\\Projects\\Strxr.Trader.Common\\Authentication\\CustomAuthStateProvider.cs",
+              "ViewState": "AQIAAB4AAAAAAAAAAAAYwCUAAAAvAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-22T14:21:19.21Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "CsvDataService.cs",
+              "DocumentMoniker": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.Common\\ExcelServices\\CsvDataService.cs",
+              "RelativeDocumentMoniker": "..\\Projects\\Strxr.Trader.Common\\ExcelServices\\CsvDataService.cs",
+              "ToolTip": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.Common\\ExcelServices\\CsvDataService.cs",
+              "RelativeToolTip": "..\\Projects\\Strxr.Trader.Common\\ExcelServices\\CsvDataService.cs",
+              "ViewState": "AQIAAHEAAAAAAAAAAAA3wCgAAAAjAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-19T15:50:12.949Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "NavigationDataAttribute.cs",
+              "DocumentMoniker": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.Common\\Navigation\\NavigationDataAttribute.cs",
+              "RelativeDocumentMoniker": "..\\Projects\\Strxr.Trader.Common\\Navigation\\NavigationDataAttribute.cs",
+              "ToolTip": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.Common\\Navigation\\NavigationDataAttribute.cs",
+              "RelativeToolTip": "..\\Projects\\Strxr.Trader.Common\\Navigation\\NavigationDataAttribute.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABAAAAAGAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-02T13:34:26.707Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "NavigationHelper.cs",
+              "DocumentMoniker": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.Common\\Navigation\\NavigationHelper.cs",
+              "RelativeDocumentMoniker": "..\\Projects\\Strxr.Trader.Common\\Navigation\\NavigationHelper.cs",
+              "ToolTip": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.Common\\Navigation\\NavigationHelper.cs",
+              "RelativeToolTip": "..\\Projects\\Strxr.Trader.Common\\Navigation\\NavigationHelper.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABYAAABBAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-16T13:08:24.594Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "NavMenuItem.cs",
+              "DocumentMoniker": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.Common\\Navigation\\NavMenuItem.cs",
+              "RelativeDocumentMoniker": "..\\Projects\\Strxr.Trader.Common\\Navigation\\NavMenuItem.cs",
+              "ToolTip": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.Common\\Navigation\\NavMenuItem.cs",
+              "RelativeToolTip": "..\\Projects\\Strxr.Trader.Common\\Navigation\\NavMenuItem.cs",
+              "ViewState": "AQIAAB0AAAAAAAAAAAAQwCUAAAAmAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-02T13:21:49.105Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "BasketTrades.razor.cs",
+              "DocumentMoniker": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.Blazor.Components\\Pages\\Trader\\BasketTrades.razor.cs",
+              "RelativeDocumentMoniker": "..\\Projects\\Strxr.Trader.Blazor.Components\\Pages\\Trader\\BasketTrades.razor.cs",
+              "ToolTip": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.Blazor.Components\\Pages\\Trader\\BasketTrades.razor.cs",
+              "RelativeToolTip": "..\\Projects\\Strxr.Trader.Blazor.Components\\Pages\\Trader\\BasketTrades.razor.cs",
+              "ViewState": "AQIAAI0AAAAAAAAAAAAUwJ0AAAAgAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-04T12:57:08.595Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "LoginPage.razor",
+              "DocumentMoniker": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.Blazor.Components\\Pages\\Authentication\\LoginPage.razor",
+              "RelativeDocumentMoniker": "..\\Projects\\Strxr.Trader.Blazor.Components\\Pages\\Authentication\\LoginPage.razor",
+              "ToolTip": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.Blazor.Components\\Pages\\Authentication\\LoginPage.razor",
+              "RelativeToolTip": "..\\Projects\\Strxr.Trader.Blazor.Components\\Pages\\Authentication\\LoginPage.razor",
+              "ViewState": "AQIAAAMAAAAAAAAAAAAAACsAAAAKAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-07-01T15:54:07.626Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "BasketTrades.razor",
+              "DocumentMoniker": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.Blazor.Components\\Pages\\Trader\\BasketTrades.razor",
+              "RelativeDocumentMoniker": "..\\Projects\\Strxr.Trader.Blazor.Components\\Pages\\Trader\\BasketTrades.razor",
+              "ToolTip": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.Blazor.Components\\Pages\\Trader\\BasketTrades.razor",
+              "RelativeToolTip": "..\\Projects\\Strxr.Trader.Blazor.Components\\Pages\\Trader\\BasketTrades.razor",
+              "ViewState": "AQIAAFwBAAAAAAAAAAAAAGABAAADAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-07-29T20:57:39.909Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "TraderHome.razor.cs",
+              "DocumentMoniker": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.Blazor.Components\\Pages\\Trader\\TraderHome.razor.cs",
+              "RelativeDocumentMoniker": "..\\Projects\\Strxr.Trader.Blazor.Components\\Pages\\Trader\\TraderHome.razor.cs",
+              "ToolTip": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.Blazor.Components\\Pages\\Trader\\TraderHome.razor.cs",
+              "RelativeToolTip": "..\\Projects\\Strxr.Trader.Blazor.Components\\Pages\\Trader\\TraderHome.razor.cs",
+              "ViewState": "AQIAAAcAAAAAAAAAAAAiwFAAAAAgAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-02T18:37:27.8Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Strxr.Trader.Common.csproj",
+              "DocumentMoniker": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.Common\\Trader.Common.csproj",
+              "RelativeDocumentMoniker": "..\\Projects\\Strxr.Trader.Common\\Trader.Common.csproj",
+              "ToolTip": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.Common\\Trader.Common.csproj",
+              "RelativeToolTip": "..\\Projects\\Strxr.Trader.Common\\Trader.Common.csproj",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAoAAAAoAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2024-07-03T18:38:16.778Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "TraderHome.razor",
+              "DocumentMoniker": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.Blazor.Components\\Pages\\Trader\\TraderHome.razor",
+              "RelativeDocumentMoniker": "..\\Projects\\Strxr.Trader.Blazor.Components\\Pages\\Trader\\TraderHome.razor",
+              "ToolTip": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.Blazor.Components\\Pages\\Trader\\TraderHome.razor",
+              "RelativeToolTip": "..\\Projects\\Strxr.Trader.Blazor.Components\\Pages\\Trader\\TraderHome.razor",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABQAAAAlAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-07-01T17:29:54.796Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "DialogService.razor.cs",
+              "DocumentMoniker": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.Blazor.Components\\Components\\Dialogs\\DialogService.razor.cs",
+              "RelativeDocumentMoniker": "..\\Projects\\Strxr.Trader.Blazor.Components\\Components\\Dialogs\\DialogService.razor.cs",
+              "ToolTip": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.Blazor.Components\\Components\\Dialogs\\DialogService.razor.cs",
+              "RelativeToolTip": "..\\Projects\\Strxr.Trader.Blazor.Components\\Components\\Dialogs\\DialogService.razor.cs",
+              "ViewState": "AQIAAKQAAAAAAAAAAIA2wLMAAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-04T12:35:17.01Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "RouteConstants.cs",
+              "DocumentMoniker": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.Common\\Routing\\RouteConstants.cs",
+              "RelativeDocumentMoniker": "..\\Projects\\Strxr.Trader.Common\\Routing\\RouteConstants.cs",
+              "ToolTip": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.Common\\Routing\\RouteConstants.cs",
+              "RelativeToolTip": "..\\Projects\\Strxr.Trader.Common\\Routing\\RouteConstants.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAArwAwAAAAsAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-16T17:55:06.66Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "ComponentExtensions.cs",
+              "DocumentMoniker": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.Blazor.Components\\ComponentExtensions.cs",
+              "RelativeDocumentMoniker": "..\\Projects\\Strxr.Trader.Blazor.Components\\ComponentExtensions.cs",
+              "ToolTip": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.Blazor.Components\\ComponentExtensions.cs",
+              "RelativeToolTip": "..\\Projects\\Strxr.Trader.Blazor.Components\\ComponentExtensions.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAsAAAATAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-01T18:54:41.047Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "StrxrBaseComponent.cs",
+              "DocumentMoniker": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.Blazor.Components\\StrxrBaseComponent.cs",
+              "RelativeDocumentMoniker": "..\\Projects\\Strxr.Trader.Blazor.Components\\StrxrBaseComponent.cs",
+              "ToolTip": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.Blazor.Components\\StrxrBaseComponent.cs",
+              "RelativeToolTip": "..\\Projects\\Strxr.Trader.Blazor.Components\\StrxrBaseComponent.cs",
+              "ViewState": "AQIAAG8AAAAAAAAAAAAxwHcAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-02T18:37:38.121Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "StrxrContainer.razor",
+              "DocumentMoniker": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.Blazor.Components\\Components\\StrxrContainer.razor",
+              "RelativeDocumentMoniker": "..\\Projects\\Strxr.Trader.Blazor.Components\\Components\\StrxrContainer.razor",
+              "ToolTip": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.Blazor.Components\\Components\\StrxrContainer.razor",
+              "RelativeToolTip": "..\\Projects\\Strxr.Trader.Blazor.Components\\Components\\StrxrContainer.razor",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-02T13:22:21.281Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "TrackAttribute.cs",
+              "DocumentMoniker": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.Common\\Trackable\\TrackAttribute.cs",
+              "RelativeDocumentMoniker": "..\\Projects\\Strxr.Trader.Common\\Trackable\\TrackAttribute.cs",
+              "ToolTip": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.Common\\Trackable\\TrackAttribute.cs",
+              "RelativeToolTip": "..\\Projects\\Strxr.Trader.Common\\Trackable\\TrackAttribute.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAkAAAARAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-15T20:52:14.415Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "IApplicationState.cs",
+              "DocumentMoniker": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.Common\\Interfaces\\IApplicationState.cs",
+              "RelativeDocumentMoniker": "..\\Projects\\Strxr.Trader.Common\\Interfaces\\IApplicationState.cs",
+              "ToolTip": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.Common\\Interfaces\\IApplicationState.cs",
+              "RelativeToolTip": "..\\Projects\\Strxr.Trader.Common\\Interfaces\\IApplicationState.cs",
+              "ViewState": "AQIAAAQAAAAAAAAAAIAwwBUAAAAoAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-01T13:12:54.855Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "RoutingHelper.cs",
+              "DocumentMoniker": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.Common\\Routing\\RoutingHelper.cs",
+              "RelativeDocumentMoniker": "..\\Projects\\Strxr.Trader.Common\\Routing\\RoutingHelper.cs",
+              "ToolTip": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.Common\\Routing\\RoutingHelper.cs",
+              "RelativeToolTip": "..\\Projects\\Strxr.Trader.Common\\Routing\\RoutingHelper.cs",
+              "ViewState": "AQIAAGgAAAAAAAAAAAAgwDIAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-16T13:09:53.494Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.WPF.Hybrid\\Config\\Development\\appsettings.json",
+              "RelativeDocumentMoniker": "..\\Projects\\Strxr.Trader.WPF.Hybrid\\Config\\Development\\appsettings.json",
+              "ToolTip": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.WPF.Hybrid\\Config\\Development\\appsettings.json",
+              "RelativeToolTip": "..\\Projects\\Strxr.Trader.WPF.Hybrid\\Config\\Development\\appsettings.json",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-08-02T13:13:36.118Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "MainLayout.razor",
+              "DocumentMoniker": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.WPF.Hybrid\\Layout\\MainLayout.razor",
+              "RelativeDocumentMoniker": "..\\Projects\\Strxr.Trader.WPF.Hybrid\\Layout\\MainLayout.razor",
+              "ToolTip": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.WPF.Hybrid\\Layout\\MainLayout.razor",
+              "RelativeToolTip": "..\\Projects\\Strxr.Trader.WPF.Hybrid\\Layout\\MainLayout.razor",
+              "ViewState": "AQIAAAMAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-02T13:13:08.997Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "NavMenu.razor",
+              "DocumentMoniker": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.WPF.Hybrid\\Layout\\NavMenu.razor",
+              "RelativeDocumentMoniker": "..\\Projects\\Strxr.Trader.WPF.Hybrid\\Layout\\NavMenu.razor",
+              "ToolTip": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.WPF.Hybrid\\Layout\\NavMenu.razor",
+              "RelativeToolTip": "..\\Projects\\Strxr.Trader.WPF.Hybrid\\Layout\\NavMenu.razor",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-02T13:12:49.402Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.WPF.Hybrid\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "..\\Projects\\Strxr.Trader.WPF.Hybrid\\MainWindow.xaml",
+              "ToolTip": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.WPF.Hybrid\\MainWindow.xaml",
+              "RelativeToolTip": "..\\Projects\\Strxr.Trader.WPF.Hybrid\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2024-08-15T20:07:13.961Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "FolderProfile.pubxml",
+              "DocumentMoniker": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.WPF.Hybrid\\Properties\\PublishProfiles\\FolderProfile.pubxml",
+              "RelativeDocumentMoniker": "..\\Projects\\Strxr.Trader.WPF.Hybrid\\Properties\\PublishProfiles\\FolderProfile.pubxml",
+              "ToolTip": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.WPF.Hybrid\\Properties\\PublishProfiles\\FolderProfile.pubxml*",
+              "RelativeToolTip": "..\\Projects\\Strxr.Trader.WPF.Hybrid\\Properties\\PublishProfiles\\FolderProfile.pubxml*",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003576|",
+              "WhenOpened": "2024-09-30T20:15:11.368Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "WebViewContainerFactory.cs",
+              "DocumentMoniker": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.WPF.Hybrid\\WebViewContainerFactory.cs",
+              "RelativeDocumentMoniker": "..\\Projects\\Strxr.Trader.WPF.Hybrid\\WebViewContainerFactory.cs",
+              "ToolTip": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.WPF.Hybrid\\WebViewContainerFactory.cs",
+              "RelativeToolTip": "..\\Projects\\Strxr.Trader.WPF.Hybrid\\WebViewContainerFactory.cs",
+              "ViewState": "AQIAAD0AAAAAAAAAAAAUwEoAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-11T20:27:00.169Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "IWebViewContainerFactory.cs",
+              "DocumentMoniker": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.WPF.Hybrid\\IWebViewContainerFactory.cs",
+              "RelativeDocumentMoniker": "..\\Projects\\Strxr.Trader.WPF.Hybrid\\IWebViewContainerFactory.cs",
+              "ToolTip": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.WPF.Hybrid\\IWebViewContainerFactory.cs",
+              "RelativeToolTip": "..\\Projects\\Strxr.Trader.WPF.Hybrid\\IWebViewContainerFactory.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAsAAAAkAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-20T17:42:01.048Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "CacheDataProvider.cs",
+              "DocumentMoniker": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.Blazor.Components\\Services\\Cache\\CacheDataProvider.cs",
+              "RelativeDocumentMoniker": "..\\Projects\\Strxr.Trader.Blazor.Components\\Services\\Cache\\CacheDataProvider.cs",
+              "ToolTip": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.Blazor.Components\\Services\\Cache\\CacheDataProvider.cs",
+              "RelativeToolTip": "..\\Projects\\Strxr.Trader.Blazor.Components\\Services\\Cache\\CacheDataProvider.cs",
+              "ViewState": "AQIAAKEAAAAAAAAAAAAMwLMAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-13T18:08:13.553Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "BasketViewModel.cs",
+              "DocumentMoniker": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.Blazor.Components\\ViewModels\\Trading\\BasketViewModel.cs",
+              "RelativeDocumentMoniker": "..\\Projects\\Strxr.Trader.Blazor.Components\\ViewModels\\Trading\\BasketViewModel.cs",
+              "ToolTip": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.Blazor.Components\\ViewModels\\Trading\\BasketViewModel.cs",
+              "RelativeToolTip": "..\\Projects\\Strxr.Trader.Blazor.Components\\ViewModels\\Trading\\BasketViewModel.cs",
+              "ViewState": "AQIAAG8BAAAAAAAAAAAAAIEBAAA0AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-24T18:28:01.789Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "CustomPanel.cs",
+              "DocumentMoniker": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.WPF.Hybrid\\Persistence\\CustomPanel.cs",
+              "RelativeDocumentMoniker": "..\\Projects\\Strxr.Trader.WPF.Hybrid\\Persistence\\CustomPanel.cs",
+              "ToolTip": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.WPF.Hybrid\\Persistence\\CustomPanel.cs",
+              "RelativeToolTip": "..\\Projects\\Strxr.Trader.WPF.Hybrid\\Persistence\\CustomPanel.cs",
+              "ViewState": "AQIAACQAAAAAAAAAAAAYwC4AAAAOAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-16T17:07:46.864Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.WPF.Hybrid\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "..\\Projects\\Strxr.Trader.WPF.Hybrid\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.WPF.Hybrid\\MainWindow.xaml.cs",
+              "RelativeToolTip": "..\\Projects\\Strxr.Trader.WPF.Hybrid\\MainWindow.xaml.cs",
+              "ViewState": "AQIAAC4AAAAAAAAAAADwvz0AAAA4AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-12T19:23:00.003Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "LocalStorageHelper.cs",
+              "DocumentMoniker": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.Common\\Helpers\\LocalStorageHelper.cs",
+              "RelativeDocumentMoniker": "..\\Projects\\Strxr.Trader.Common\\Helpers\\LocalStorageHelper.cs",
+              "ToolTip": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.Common\\Helpers\\LocalStorageHelper.cs",
+              "RelativeToolTip": "..\\Projects\\Strxr.Trader.Common\\Helpers\\LocalStorageHelper.cs",
+              "ViewState": "AQIAABQAAAAAAAAAAAAAwCEAAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-12T17:59:36.442Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "WebViewContainer.xaml",
+              "DocumentMoniker": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.WPF.Hybrid\\WebViewContainer.xaml",
+              "RelativeDocumentMoniker": "..\\Projects\\Strxr.Trader.WPF.Hybrid\\WebViewContainer.xaml",
+              "ToolTip": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.WPF.Hybrid\\WebViewContainer.xaml",
+              "RelativeToolTip": "..\\Projects\\Strxr.Trader.WPF.Hybrid\\WebViewContainer.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2024-10-04T19:53:51.148Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "AppHome.razor.cs",
+              "DocumentMoniker": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.WPF.Hybrid\\AppHome.razor.cs",
+              "RelativeDocumentMoniker": "..\\Projects\\Strxr.Trader.WPF.Hybrid\\AppHome.razor.cs",
+              "ToolTip": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.WPF.Hybrid\\AppHome.razor.cs",
+              "RelativeToolTip": "..\\Projects\\Strxr.Trader.WPF.Hybrid\\AppHome.razor.cs",
+              "ViewState": "AQIAAC8AAAAAAAAAAAAMwDkAAAArAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-01T17:50:55.511Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "BasketConstants.cs",
+              "DocumentMoniker": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.Blazor.Components\\ViewModels\\Trading\\BasketConstants.cs",
+              "RelativeDocumentMoniker": "..\\Projects\\Strxr.Trader.Blazor.Components\\ViewModels\\Trading\\BasketConstants.cs",
+              "ToolTip": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.Blazor.Components\\ViewModels\\Trading\\BasketConstants.cs",
+              "RelativeToolTip": "..\\Projects\\Strxr.Trader.Blazor.Components\\ViewModels\\Trading\\BasketConstants.cs",
+              "ViewState": "AQIAAAMAAAAAAAAAAAAmwBUAAAA7AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-24T18:27:55.083Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.WPF.Hybrid\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "..\\Projects\\Strxr.Trader.WPF.Hybrid\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.WPF.Hybrid\\Properties\\launchSettings.json",
+              "RelativeToolTip": "..\\Projects\\Strxr.Trader.WPF.Hybrid\\Properties\\launchSettings.json",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2024-09-30T20:15:25.606Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "OptionChainsForSymbolConsumer.cs",
+              "DocumentMoniker": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.Blazor.Components\\Services\\Kafka\\OptionChainsForSymbolConsumer.cs",
+              "RelativeDocumentMoniker": "..\\Projects\\Strxr.Trader.Blazor.Components\\Services\\Kafka\\OptionChainsForSymbolConsumer.cs",
+              "ToolTip": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.Blazor.Components\\Services\\Kafka\\OptionChainsForSymbolConsumer.cs",
+              "RelativeToolTip": "..\\Projects\\Strxr.Trader.Blazor.Components\\Services\\Kafka\\OptionChainsForSymbolConsumer.cs",
+              "ViewState": "AQIAAAcAAAAAAAAAAAD4vxQAAAAjAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-13T20:07:01.701Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "App.xaml.cs",
+              "DocumentMoniker": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.WPF.Hybrid\\App.xaml.cs",
+              "RelativeDocumentMoniker": "..\\Projects\\Strxr.Trader.WPF.Hybrid\\App.xaml.cs",
+              "ToolTip": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.WPF.Hybrid\\App.xaml.cs",
+              "RelativeToolTip": "..\\Projects\\Strxr.Trader.WPF.Hybrid\\App.xaml.cs",
+              "ViewState": "AQIAAEAAAAAAAAAAAAAAwFUAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-19T15:59:33.866Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "Strxr.Trader.WPF.Hybrid.csproj",
+              "DocumentMoniker": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.WPF.Hybrid\\Strxr.Trader.WPF.Hybrid.csproj",
+              "RelativeDocumentMoniker": "..\\Projects\\Strxr.Trader.WPF.Hybrid\\Strxr.Trader.WPF.Hybrid.csproj",
+              "ToolTip": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.WPF.Hybrid\\Strxr.Trader.WPF.Hybrid.csproj*",
+              "RelativeToolTip": "..\\Projects\\Strxr.Trader.WPF.Hybrid\\Strxr.Trader.WPF.Hybrid.csproj*",
+              "ViewState": "AQIAAAMAAAAAAAAAAIBJwD4AAAALAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2024-08-19T15:53:20.595Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.WPF\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "..\\Projects\\Strxr.Trader.WPF\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.WPF\\MainWindow.xaml.cs",
+              "RelativeToolTip": "..\\Projects\\Strxr.Trader.WPF\\MainWindow.xaml.cs",
+              "ViewState": "AQIAAAwAAAAAAAAAAIBJwAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-26T14:08:53.195Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "OptionChainCacheProvider.cs",
+              "DocumentMoniker": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.Blazor.Components\\Services\\Cache\\OptionChainCacheProvider.cs",
+              "RelativeDocumentMoniker": "..\\Projects\\Strxr.Trader.Blazor.Components\\Services\\Cache\\OptionChainCacheProvider.cs",
+              "ToolTip": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.Blazor.Components\\Services\\Cache\\OptionChainCacheProvider.cs",
+              "RelativeToolTip": "..\\Projects\\Strxr.Trader.Blazor.Components\\Services\\Cache\\OptionChainCacheProvider.cs",
+              "ViewState": "AQIAAA0AAAAAAAAAAAAmwBkAAAAFAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-14T17:54:02.446Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "ICacheData.cs",
+              "DocumentMoniker": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.Blazor.Components\\Services\\Cache\\ICacheData.cs",
+              "RelativeDocumentMoniker": "..\\Projects\\Strxr.Trader.Blazor.Components\\Services\\Cache\\ICacheData.cs",
+              "ToolTip": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.Blazor.Components\\Services\\Cache\\ICacheData.cs",
+              "RelativeToolTip": "..\\Projects\\Strxr.Trader.Blazor.Components\\Services\\Cache\\ICacheData.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAgAAAAVAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-09T19:55:14.189Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "BasketOrdersService.cs",
+              "DocumentMoniker": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.Blazor.Components\\Services\\Trading\\BasketOrdersService.cs",
+              "RelativeDocumentMoniker": "..\\Projects\\Strxr.Trader.Blazor.Components\\Services\\Trading\\BasketOrdersService.cs",
+              "ToolTip": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.Blazor.Components\\Services\\Trading\\BasketOrdersService.cs",
+              "RelativeToolTip": "..\\Projects\\Strxr.Trader.Blazor.Components\\Services\\Trading\\BasketOrdersService.cs",
+              "ViewState": "AQIAAA8AAAAAAAAAAAD4vxoAAAAQAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-24T18:24:07.325Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "LoginPage.razor.cs",
+              "DocumentMoniker": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.Blazor.Components\\Pages\\Authentication\\LoginPage.razor.cs",
+              "RelativeDocumentMoniker": "..\\Projects\\Strxr.Trader.Blazor.Components\\Pages\\Authentication\\LoginPage.razor.cs",
+              "ToolTip": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.Blazor.Components\\Pages\\Authentication\\LoginPage.razor.cs",
+              "RelativeToolTip": "..\\Projects\\Strxr.Trader.Blazor.Components\\Pages\\Authentication\\LoginPage.razor.cs",
+              "ViewState": "AQIAADIAAAAAAAAAAAAAwD8AAAAUAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-31T18:22:18.023Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "ApiConfig.json",
+              "DocumentMoniker": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.WPF.Hybrid\\Config\\Development\\ApiConfig.json",
+              "RelativeDocumentMoniker": "..\\Projects\\Strxr.Trader.WPF.Hybrid\\Config\\Development\\ApiConfig.json",
+              "ToolTip": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.WPF.Hybrid\\Config\\Development\\ApiConfig.json",
+              "RelativeToolTip": "..\\Projects\\Strxr.Trader.WPF.Hybrid\\Config\\Development\\ApiConfig.json",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2024-07-01T18:01:38.498Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "ApiConfig.json",
+              "DocumentMoniker": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.WPF.Hybrid\\Config\\Production\\ApiConfig.json",
+              "RelativeDocumentMoniker": "..\\Projects\\Strxr.Trader.WPF.Hybrid\\Config\\Production\\ApiConfig.json",
+              "ToolTip": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.WPF.Hybrid\\Config\\Production\\ApiConfig.json",
+              "RelativeToolTip": "..\\Projects\\Strxr.Trader.WPF.Hybrid\\Config\\Production\\ApiConfig.json",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAUAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2024-07-01T18:01:56.02Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "App.xaml",
+              "DocumentMoniker": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.WPF.Hybrid\\App.xaml",
+              "RelativeDocumentMoniker": "..\\Projects\\Strxr.Trader.WPF.Hybrid\\App.xaml",
+              "ToolTip": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.WPF.Hybrid\\App.xaml",
+              "RelativeToolTip": "..\\Projects\\Strxr.Trader.WPF.Hybrid\\App.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2024-07-01T17:36:47.488Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 66,
+              "Title": "ApplicationState.cs",
+              "DocumentMoniker": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.Common\\ApplicationState.cs",
+              "RelativeDocumentMoniker": "..\\Projects\\Strxr.Trader.Common\\ApplicationState.cs",
+              "ToolTip": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.Common\\ApplicationState.cs",
+              "RelativeToolTip": "..\\Projects\\Strxr.Trader.Common\\ApplicationState.cs",
+              "ViewState": "AQIAACMAAAAAAAAAAADwvzIAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-14T18:30:29.232Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 57,
+              "Title": "Endpoints.cs",
+              "DocumentMoniker": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.Blazor.Components\\Services\\Endpoints.cs",
+              "RelativeDocumentMoniker": "..\\Projects\\Strxr.Trader.Blazor.Components\\Services\\Endpoints.cs",
+              "ToolTip": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.Blazor.Components\\Services\\Endpoints.cs",
+              "RelativeToolTip": "..\\Projects\\Strxr.Trader.Blazor.Components\\Services\\Endpoints.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAC4AAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-24T18:25:12.665Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 59,
+              "Title": "ViewModelExtensions.cs",
+              "DocumentMoniker": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.Blazor.Components\\ViewModels\\ViewModelExtensions.cs",
+              "RelativeDocumentMoniker": "..\\Projects\\Strxr.Trader.Blazor.Components\\ViewModels\\ViewModelExtensions.cs",
+              "ToolTip": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.Blazor.Components\\ViewModels\\ViewModelExtensions.cs",
+              "RelativeToolTip": "..\\Projects\\Strxr.Trader.Blazor.Components\\ViewModels\\ViewModelExtensions.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAYAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-24T18:28:55.654Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "CopyConfigFiles.ps1",
+              "DocumentMoniker": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.WPF.Hybrid\\CopyConfigFiles.ps1",
+              "RelativeDocumentMoniker": "..\\Projects\\Strxr.Trader.WPF.Hybrid\\CopyConfigFiles.ps1",
+              "ToolTip": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.WPF.Hybrid\\CopyConfigFiles.ps1",
+              "RelativeToolTip": "..\\Projects\\Strxr.Trader.WPF.Hybrid\\CopyConfigFiles.ps1",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABcAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2024-08-06T12:28:04.892Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 56,
+              "Title": "OptionChainViewModel.cs",
+              "DocumentMoniker": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.Blazor.Components\\ViewModels\\Trading\\OptionChainViewModel.cs",
+              "RelativeDocumentMoniker": "..\\Projects\\Strxr.Trader.Blazor.Components\\ViewModels\\Trading\\OptionChainViewModel.cs",
+              "ToolTip": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.Blazor.Components\\ViewModels\\Trading\\OptionChainViewModel.cs",
+              "RelativeToolTip": "..\\Projects\\Strxr.Trader.Blazor.Components\\ViewModels\\Trading\\OptionChainViewModel.cs",
+              "ViewState": "AQIAABMBAAAAAAAAAIBQwBsBAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-06T18:48:24.591Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 58,
+              "Title": "HttpUtils.cs",
+              "DocumentMoniker": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.Blazor.Components\\Services\\HttpUtils.cs",
+              "RelativeDocumentMoniker": "..\\Projects\\Strxr.Trader.Blazor.Components\\Services\\HttpUtils.cs",
+              "ToolTip": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.Blazor.Components\\Services\\HttpUtils.cs",
+              "RelativeToolTip": "..\\Projects\\Strxr.Trader.Blazor.Components\\Services\\HttpUtils.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAIAAAASAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-24T18:25:26.636Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 60,
+              "Title": "_Imports.razor",
+              "DocumentMoniker": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.Blazor.Components\\_Imports.razor",
+              "RelativeDocumentMoniker": "..\\Projects\\Strxr.Trader.Blazor.Components\\_Imports.razor",
+              "ToolTip": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.Blazor.Components\\_Imports.razor",
+              "RelativeToolTip": "..\\Projects\\Strxr.Trader.Blazor.Components\\_Imports.razor",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAxwA4AAAA4AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-07-22T18:27:26.872Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 61,
+              "Title": "StrxrModelBase.cs",
+              "DocumentMoniker": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.Blazor.Components\\Models\\StrxrModelBase.cs",
+              "RelativeDocumentMoniker": "..\\Projects\\Strxr.Trader.Blazor.Components\\Models\\StrxrModelBase.cs",
+              "ToolTip": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.Blazor.Components\\Models\\StrxrModelBase.cs",
+              "RelativeToolTip": "..\\Projects\\Strxr.Trader.Blazor.Components\\Models\\StrxrModelBase.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAQAAAAoAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-24T18:19:36.929Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 62,
+              "Title": "CustomValidator.cs",
+              "DocumentMoniker": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.Blazor.Components\\Components\\CustomValidator.cs",
+              "RelativeDocumentMoniker": "..\\Projects\\Strxr.Trader.Blazor.Components\\Components\\CustomValidator.cs",
+              "ToolTip": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.Blazor.Components\\Components\\CustomValidator.cs",
+              "RelativeToolTip": "..\\Projects\\Strxr.Trader.Blazor.Components\\Components\\CustomValidator.cs",
+              "ViewState": "AQIAAAgAAAAAAAAAAAAAwAkAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-31T14:08:17.829Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 64,
+              "Title": "OrderViewModel.cs",
+              "DocumentMoniker": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.Blazor.Components\\ViewModels\\Trading\\OrderViewModel.cs",
+              "RelativeDocumentMoniker": "..\\Projects\\Strxr.Trader.Blazor.Components\\ViewModels\\Trading\\OrderViewModel.cs",
+              "ToolTip": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.Blazor.Components\\ViewModels\\Trading\\OrderViewModel.cs",
+              "RelativeToolTip": "..\\Projects\\Strxr.Trader.Blazor.Components\\ViewModels\\Trading\\OrderViewModel.cs",
+              "ViewState": "AQIAAMIDAAAAAAAAAAAYwNoDAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-24T18:28:23.968Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 63,
+              "Title": "OrderModel.cs",
+              "DocumentMoniker": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.Blazor.Components\\Models\\Trading\\OrderModel.cs",
+              "RelativeDocumentMoniker": "..\\Projects\\Strxr.Trader.Blazor.Components\\Models\\Trading\\OrderModel.cs",
+              "ToolTip": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.Blazor.Components\\Models\\Trading\\OrderModel.cs",
+              "RelativeToolTip": "..\\Projects\\Strxr.Trader.Blazor.Components\\Models\\Trading\\OrderModel.cs",
+              "ViewState": "AQIAAI0AAAAAAAAAAAAAwJ0AAAAnAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-25T17:42:12.501Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 65,
+              "Title": "BasketModel.cs",
+              "DocumentMoniker": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.Blazor.Components\\Models\\Trading\\BasketModel.cs",
+              "RelativeDocumentMoniker": "..\\Projects\\Strxr.Trader.Blazor.Components\\Models\\Trading\\BasketModel.cs",
+              "ToolTip": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.Blazor.Components\\Models\\Trading\\BasketModel.cs",
+              "RelativeToolTip": "..\\Projects\\Strxr.Trader.Blazor.Components\\Models\\Trading\\BasketModel.cs",
+              "ViewState": "AQIAAA8AAAAAAAAAAAA1wAEAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-25T17:41:56.114Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 67,
+              "Title": "BuySellButton.razor.cs",
+              "DocumentMoniker": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.Blazor.Components\\Components\\BuySellButton.razor.cs",
+              "RelativeDocumentMoniker": "..\\Projects\\Strxr.Trader.Blazor.Components\\Components\\BuySellButton.razor.cs",
+              "ToolTip": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.Blazor.Components\\Components\\BuySellButton.razor.cs",
+              "RelativeToolTip": "..\\Projects\\Strxr.Trader.Blazor.Components\\Components\\BuySellButton.razor.cs",
+              "ViewState": "AQIAAA8AAAAAAAAAAAAwwCIAAAA8AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-05T15:20:17.319Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 124,
+              "Title": "AppSettings.cs",
+              "DocumentMoniker": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.Common\\AppSettings.cs",
+              "RelativeDocumentMoniker": "..\\Projects\\Strxr.Trader.Common\\AppSettings.cs",
+              "ToolTip": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.Common\\AppSettings.cs",
+              "RelativeToolTip": "..\\Projects\\Strxr.Trader.Common\\AppSettings.cs",
+              "ViewState": "AQIAAA4AAAAAAAAAAIA0wBwAAAARAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-10T17:18:48.046Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 125,
+              "Title": "FileDialogService.cs",
+              "DocumentMoniker": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.Platform.WPF\\FileServices\\FileDialogService.cs",
+              "RelativeDocumentMoniker": "..\\Projects\\Strxr.Trader.Platform.WPF\\FileServices\\FileDialogService.cs",
+              "ToolTip": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.Platform.WPF\\FileServices\\FileDialogService.cs",
+              "RelativeToolTip": "..\\Projects\\Strxr.Trader.Platform.WPF\\FileServices\\FileDialogService.cs",
+              "ViewState": "AQIAAAQAAAAAAAAAAADwvxQAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-04T12:34:21.958Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 126,
+              "Title": "Microsoft.NET.Sdk.DefaultItems.Shared.targets",
+              "DocumentMoniker": "C:\\Program Files\\dotnet\\sdk\\8.0.205\\Sdks\\Microsoft.NET.Sdk\\targets\\Microsoft.NET.Sdk.DefaultItems.Shared.targets",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\Program Files\\dotnet\\sdk\\8.0.205\\Sdks\\Microsoft.NET.Sdk\\targets\\Microsoft.NET.Sdk.DefaultItems.Shared.targets",
+              "ToolTip": "C:\\Program Files\\dotnet\\sdk\\8.0.205\\Sdks\\Microsoft.NET.Sdk\\targets\\Microsoft.NET.Sdk.DefaultItems.Shared.targets",
+              "RelativeToolTip": "..\\..\\..\\..\\Program Files\\dotnet\\sdk\\8.0.205\\Sdks\\Microsoft.NET.Sdk\\targets\\Microsoft.NET.Sdk.DefaultItems.Shared.targets",
+              "ViewState": "AQIAAMMAAAAAAAAAAABBwNkAAABDAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003801|",
+              "WhenOpened": "2024-07-09T17:07:17.773Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 127,
+              "Title": "app.css",
+              "DocumentMoniker": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.WPF.Hybrid\\wwwroot\\css\\app.css",
+              "RelativeDocumentMoniker": "..\\Projects\\Strxr.Trader.WPF.Hybrid\\wwwroot\\css\\app.css",
+              "ToolTip": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.WPF.Hybrid\\wwwroot\\css\\app.css",
+              "RelativeToolTip": "..\\Projects\\Strxr.Trader.WPF.Hybrid\\wwwroot\\css\\app.css",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2024-07-04T18:55:40.91Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 128,
+              "Title": "IKeyProvider.cs",
+              "DocumentMoniker": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.Common\\Interfaces\\IKeyProvider.cs",
+              "RelativeDocumentMoniker": "..\\Projects\\Strxr.Trader.Common\\Interfaces\\IKeyProvider.cs",
+              "ToolTip": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.Common\\Interfaces\\IKeyProvider.cs",
+              "RelativeToolTip": "..\\Projects\\Strxr.Trader.Common\\Interfaces\\IKeyProvider.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAoAAAAYAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-03T18:42:10.93Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 68,
+              "Title": "DataActionButton.razor.cs",
+              "DocumentMoniker": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.Blazor.Components\\Components\\DataActionButton.razor.cs",
+              "RelativeDocumentMoniker": "..\\Projects\\Strxr.Trader.Blazor.Components\\Components\\DataActionButton.razor.cs",
+              "ToolTip": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.Blazor.Components\\Components\\DataActionButton.razor.cs",
+              "RelativeToolTip": "..\\Projects\\Strxr.Trader.Blazor.Components\\Components\\DataActionButton.razor.cs",
+              "ViewState": "AQIAABsAAAAAAAAAAADwvyUAAAAIAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-23T20:02:44.384Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 70,
+              "Title": "OptionChainMarketDataConsumer.cs",
+              "DocumentMoniker": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.Blazor.Components\\Services\\Kafka\\OptionChainMarketDataConsumer.cs",
+              "RelativeDocumentMoniker": "..\\Projects\\Strxr.Trader.Blazor.Components\\Services\\Kafka\\OptionChainMarketDataConsumer.cs",
+              "ToolTip": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.Blazor.Components\\Services\\Kafka\\OptionChainMarketDataConsumer.cs",
+              "RelativeToolTip": "..\\Projects\\Strxr.Trader.Blazor.Components\\Services\\Kafka\\OptionChainMarketDataConsumer.cs",
+              "ViewState": "AQIAAAEAAAAAAAAAAAAAwBMAAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-13T20:07:01.871Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 71,
+              "Title": "StockMarketDataConsumer.cs",
+              "DocumentMoniker": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.Blazor.Components\\Services\\Kafka\\StockMarketDataConsumer.cs",
+              "RelativeDocumentMoniker": "..\\Projects\\Strxr.Trader.Blazor.Components\\Services\\Kafka\\StockMarketDataConsumer.cs",
+              "ToolTip": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.Blazor.Components\\Services\\Kafka\\StockMarketDataConsumer.cs",
+              "RelativeToolTip": "..\\Projects\\Strxr.Trader.Blazor.Components\\Services\\Kafka\\StockMarketDataConsumer.cs",
+              "ViewState": "AQIAAAYAAAAAAAAAAAAAwB4AAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-13T20:07:02.012Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 69,
+              "Title": "MarketDataStore.cs",
+              "DocumentMoniker": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.Blazor.Components\\Services\\Cache\\DataStore\\MarketDataStore.cs",
+              "RelativeDocumentMoniker": "..\\Projects\\Strxr.Trader.Blazor.Components\\Services\\Cache\\DataStore\\MarketDataStore.cs",
+              "ToolTip": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.Blazor.Components\\Services\\Cache\\DataStore\\MarketDataStore.cs",
+              "RelativeToolTip": "..\\Projects\\Strxr.Trader.Blazor.Components\\Services\\Cache\\DataStore\\MarketDataStore.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAIBJwA8AAAA/AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-05T19:58:35.476Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 73,
+              "Title": "AppEvent.cs",
+              "DocumentMoniker": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.Common\\EventAggregator\\AppEvent.cs",
+              "RelativeDocumentMoniker": "..\\Projects\\Strxr.Trader.Common\\EventAggregator\\AppEvent.cs",
+              "ToolTip": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.Common\\EventAggregator\\AppEvent.cs",
+              "RelativeToolTip": "..\\Projects\\Strxr.Trader.Common\\EventAggregator\\AppEvent.cs",
+              "ViewState": "AQIAAA0AAAAAAAAAAAAmwBsAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-03T20:35:01.889Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 72,
+              "Title": "MarketDataHelper.cs",
+              "DocumentMoniker": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.Blazor.Components\\Services\\Cache\\DataStore\\MarketDataHelper.cs",
+              "RelativeDocumentMoniker": "..\\Projects\\Strxr.Trader.Blazor.Components\\Services\\Cache\\DataStore\\MarketDataHelper.cs",
+              "ToolTip": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.Blazor.Components\\Services\\Cache\\DataStore\\MarketDataHelper.cs",
+              "RelativeToolTip": "..\\Projects\\Strxr.Trader.Blazor.Components\\Services\\Cache\\DataStore\\MarketDataHelper.cs",
+              "ViewState": "AQIAAAsAAAAAAAAAAAAIwBMAAAAMAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-14T13:43:46.711Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 74,
+              "Title": "OptionsMarketDataStore.cs",
+              "DocumentMoniker": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.Blazor.Components\\Services\\Cache\\DataStore\\OptionsMarketDataStore.cs",
+              "RelativeDocumentMoniker": "..\\Projects\\Strxr.Trader.Blazor.Components\\Services\\Cache\\DataStore\\OptionsMarketDataStore.cs",
+              "ToolTip": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.Blazor.Components\\Services\\Cache\\DataStore\\OptionsMarketDataStore.cs",
+              "RelativeToolTip": "..\\Projects\\Strxr.Trader.Blazor.Components\\Services\\Cache\\DataStore\\OptionsMarketDataStore.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAsAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-05T19:59:28.689Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 75,
+              "Title": "OptionContractDetailsModel.cs",
+              "DocumentMoniker": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.Blazor.Components\\Models\\Trading\\OptionContractDetailsModel.cs",
+              "RelativeDocumentMoniker": "..\\Projects\\Strxr.Trader.Blazor.Components\\Models\\Trading\\OptionContractDetailsModel.cs",
+              "ToolTip": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.Blazor.Components\\Models\\Trading\\OptionContractDetailsModel.cs",
+              "RelativeToolTip": "..\\Projects\\Strxr.Trader.Blazor.Components\\Models\\Trading\\OptionContractDetailsModel.cs",
+              "ViewState": "AQIAABEAAAAAAAAAAAAAwAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-31T17:41:26.526Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 77,
+              "Title": "ServiceRegistrationExtensions.cs",
+              "DocumentMoniker": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.WPF.Hybrid\\ServiceRegistrationExtensions.cs",
+              "RelativeDocumentMoniker": "..\\Projects\\Strxr.Trader.WPF.Hybrid\\ServiceRegistrationExtensions.cs",
+              "ToolTip": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.WPF.Hybrid\\ServiceRegistrationExtensions.cs",
+              "RelativeToolTip": "..\\Projects\\Strxr.Trader.WPF.Hybrid\\ServiceRegistrationExtensions.cs",
+              "ViewState": "AQIAADQAAAAAAAAAAEBVwE4AAAA9AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-01T12:53:13.746Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 76,
+              "Title": "KafkaConnectionManager.cs",
+              "DocumentMoniker": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.Blazor.Components\\Services\\Kafka\\KafkaConnectionManager.cs",
+              "RelativeDocumentMoniker": "..\\Projects\\Strxr.Trader.Blazor.Components\\Services\\Kafka\\KafkaConnectionManager.cs",
+              "ToolTip": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.Blazor.Components\\Services\\Kafka\\KafkaConnectionManager.cs",
+              "RelativeToolTip": "..\\Projects\\Strxr.Trader.Blazor.Components\\Services\\Kafka\\KafkaConnectionManager.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABMAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-24T18:25:33.195Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 78,
+              "Title": "KafkaConsumerService.cs",
+              "DocumentMoniker": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.Blazor.Components\\Services\\Kafka\\KafkaConsumerService.cs",
+              "RelativeDocumentMoniker": "..\\Projects\\Strxr.Trader.Blazor.Components\\Services\\Kafka\\KafkaConsumerService.cs",
+              "ToolTip": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.Blazor.Components\\Services\\Kafka\\KafkaConsumerService.cs",
+              "RelativeToolTip": "..\\Projects\\Strxr.Trader.Blazor.Components\\Services\\Kafka\\KafkaConsumerService.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAHoAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-13T20:06:51.273Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 79,
+              "Title": "KafkaConsumerFactory.cs",
+              "DocumentMoniker": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.Blazor.Components\\Services\\Kafka\\KafkaConsumerFactory.cs",
+              "RelativeDocumentMoniker": "..\\Projects\\Strxr.Trader.Blazor.Components\\Services\\Kafka\\KafkaConsumerFactory.cs",
+              "ToolTip": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.Blazor.Components\\Services\\Kafka\\KafkaConsumerFactory.cs",
+              "RelativeToolTip": "..\\Projects\\Strxr.Trader.Blazor.Components\\Services\\Kafka\\KafkaConsumerFactory.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAUAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-13T20:06:39.216Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 81,
+              "Title": "OptionChainsViewer.razor",
+              "DocumentMoniker": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.Blazor.Components\\Components\\Trading\\OptionChainsViewer.razor",
+              "RelativeDocumentMoniker": "..\\Projects\\Strxr.Trader.Blazor.Components\\Components\\Trading\\OptionChainsViewer.razor",
+              "ToolTip": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.Blazor.Components\\Components\\Trading\\OptionChainsViewer.razor",
+              "RelativeToolTip": "..\\Projects\\Strxr.Trader.Blazor.Components\\Components\\Trading\\OptionChainsViewer.razor",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABIAAAAdAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-08-12T14:33:30.454Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 80,
+              "Title": "OptionChainsViewer.razor.cs",
+              "DocumentMoniker": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.Blazor.Components\\Components\\Trading\\OptionChainsViewer.razor.cs",
+              "RelativeDocumentMoniker": "..\\Projects\\Strxr.Trader.Blazor.Components\\Components\\Trading\\OptionChainsViewer.razor.cs",
+              "ToolTip": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.Blazor.Components\\Components\\Trading\\OptionChainsViewer.razor.cs",
+              "RelativeToolTip": "..\\Projects\\Strxr.Trader.Blazor.Components\\Components\\Trading\\OptionChainsViewer.razor.cs",
+              "ViewState": "AQIAAAMAAAAAAAAAAIBJwBoAAAAvAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-12T14:33:58.614Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 82,
+              "Title": "DataActionButton.razor",
+              "DocumentMoniker": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.Blazor.Components\\Components\\DataActionButton.razor",
+              "RelativeDocumentMoniker": "..\\Projects\\Strxr.Trader.Blazor.Components\\Components\\DataActionButton.razor",
+              "ToolTip": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.Blazor.Components\\Components\\DataActionButton.razor",
+              "RelativeToolTip": "..\\Projects\\Strxr.Trader.Blazor.Components\\Components\\DataActionButton.razor",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-07-23T20:01:15.722Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 84,
+              "Title": "CommandButton.razor",
+              "DocumentMoniker": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.Blazor.Components\\Components\\CommandButton.razor",
+              "RelativeDocumentMoniker": "..\\Projects\\Strxr.Trader.Blazor.Components\\Components\\CommandButton.razor",
+              "ToolTip": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.Blazor.Components\\Components\\CommandButton.razor",
+              "RelativeToolTip": "..\\Projects\\Strxr.Trader.Blazor.Components\\Components\\CommandButton.razor",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAUAAAAXAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-07-05T14:30:10.344Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 83,
+              "Title": "BuySellButton.razor",
+              "DocumentMoniker": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.Blazor.Components\\Components\\BuySellButton.razor",
+              "RelativeDocumentMoniker": "..\\Projects\\Strxr.Trader.Blazor.Components\\Components\\BuySellButton.razor",
+              "ToolTip": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.Blazor.Components\\Components\\BuySellButton.razor",
+              "RelativeToolTip": "..\\Projects\\Strxr.Trader.Blazor.Components\\Components\\BuySellButton.razor",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAcAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-07-05T15:20:12.174Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 85,
+              "Title": "AppHome.razor",
+              "DocumentMoniker": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.WPF.Hybrid\\AppHome.razor",
+              "RelativeDocumentMoniker": "..\\Projects\\Strxr.Trader.WPF.Hybrid\\AppHome.razor",
+              "ToolTip": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.WPF.Hybrid\\AppHome.razor",
+              "RelativeToolTip": "..\\Projects\\Strxr.Trader.WPF.Hybrid\\AppHome.razor",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAIAAAAGAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-07-01T17:33:55.334Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 87,
+              "Title": "ObservableDictionaryCollection.cs",
+              "DocumentMoniker": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.Common\\Collections\\ObservableDictionaryCollection.cs",
+              "RelativeDocumentMoniker": "..\\Projects\\Strxr.Trader.Common\\Collections\\ObservableDictionaryCollection.cs",
+              "ToolTip": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.Common\\Collections\\ObservableDictionaryCollection.cs",
+              "RelativeToolTip": "..\\Projects\\Strxr.Trader.Common\\Collections\\ObservableDictionaryCollection.cs",
+              "ViewState": "AQIAAEsAAAAAAAAAAAAowF4AAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-03T18:39:21.049Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 86,
+              "Title": "AppConstants.cs",
+              "DocumentMoniker": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.Common\\AppConstants.cs",
+              "RelativeDocumentMoniker": "..\\Projects\\Strxr.Trader.Common\\AppConstants.cs",
+              "ToolTip": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.Common\\AppConstants.cs",
+              "RelativeToolTip": "..\\Projects\\Strxr.Trader.Common\\AppConstants.cs",
+              "ViewState": "AQIAABwAAAAAAAAAAIBJwCsAAABGAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-12T17:59:54.134Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 88,
+              "Title": "Utils.cs",
+              "DocumentMoniker": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.Common\\Utils.cs",
+              "RelativeDocumentMoniker": "..\\Projects\\Strxr.Trader.Common\\Utils.cs",
+              "ToolTip": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.Common\\Utils.cs",
+              "RelativeToolTip": "..\\Projects\\Strxr.Trader.Common\\Utils.cs",
+              "ViewState": "AQIAADcAAAAAAAAAAAAYwE4AAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-01T19:20:40.719Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 89,
+              "Title": "Global.cs",
+              "DocumentMoniker": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.Common\\Global.cs",
+              "RelativeDocumentMoniker": "..\\Projects\\Strxr.Trader.Common\\Global.cs",
+              "ToolTip": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.Common\\Global.cs",
+              "RelativeToolTip": "..\\Projects\\Strxr.Trader.Common\\Global.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAsAAAA2AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-10T15:24:06.98Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 90,
+              "Title": "OptionSelectorViewModel.cs",
+              "DocumentMoniker": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.Blazor.Components\\ViewModels\\Trading\\OptionSelectorViewModel.cs",
+              "RelativeDocumentMoniker": "..\\Projects\\Strxr.Trader.Blazor.Components\\ViewModels\\Trading\\OptionSelectorViewModel.cs",
+              "ToolTip": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.Blazor.Components\\ViewModels\\Trading\\OptionSelectorViewModel.cs",
+              "RelativeToolTip": "..\\Projects\\Strxr.Trader.Blazor.Components\\ViewModels\\Trading\\OptionSelectorViewModel.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAwAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-06T18:48:00.127Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 91,
+              "Title": "BasketTopicConnector.cs",
+              "DocumentMoniker": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.Blazor.Components\\ViewModels\\Trading\\BasketTopicConnector.cs",
+              "RelativeDocumentMoniker": "..\\Projects\\Strxr.Trader.Blazor.Components\\ViewModels\\Trading\\BasketTopicConnector.cs",
+              "ToolTip": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.Blazor.Components\\ViewModels\\Trading\\BasketTopicConnector.cs",
+              "RelativeToolTip": "..\\Projects\\Strxr.Trader.Blazor.Components\\ViewModels\\Trading\\BasketTopicConnector.cs",
+              "ViewState": "AQIAAAIAAAAAAAAAAAAxwAAAAAANAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-24T18:28:08.759Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 92,
+              "Title": "ITradingService.cs",
+              "DocumentMoniker": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.Common\\Interfaces\\ITradingService.cs",
+              "RelativeDocumentMoniker": "..\\Projects\\Strxr.Trader.Common\\Interfaces\\ITradingService.cs",
+              "ToolTip": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.Common\\Interfaces\\ITradingService.cs",
+              "RelativeToolTip": "..\\Projects\\Strxr.Trader.Common\\Interfaces\\ITradingService.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABAAAAA1AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-06T13:14:11.401Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 93,
+              "Title": "IServicesHelper.cs",
+              "DocumentMoniker": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.Common\\Interfaces\\IServicesHelper.cs",
+              "RelativeDocumentMoniker": "..\\Projects\\Strxr.Trader.Common\\Interfaces\\IServicesHelper.cs",
+              "ToolTip": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.Common\\Interfaces\\IServicesHelper.cs",
+              "RelativeToolTip": "..\\Projects\\Strxr.Trader.Common\\Interfaces\\IServicesHelper.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAcAAAAZAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-24T15:26:07.731Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 94,
+              "Title": "CommonStaticHelper.cs",
+              "DocumentMoniker": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.Common\\CommonStaticHelper.cs",
+              "RelativeDocumentMoniker": "..\\Projects\\Strxr.Trader.Common\\CommonStaticHelper.cs",
+              "ToolTip": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.Common\\CommonStaticHelper.cs",
+              "RelativeToolTip": "..\\Projects\\Strxr.Trader.Common\\CommonStaticHelper.cs",
+              "ViewState": "AQIAAAYAAAAAAAAAAIBJwCYAAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-24T15:31:08.231Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 95,
+              "Title": "StaticDataStore.cs",
+              "DocumentMoniker": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.Blazor.Components\\Services\\StaticData\\StaticDataStore.cs",
+              "RelativeDocumentMoniker": "..\\Projects\\Strxr.Trader.Blazor.Components\\Services\\StaticData\\StaticDataStore.cs",
+              "ToolTip": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.Blazor.Components\\Services\\StaticData\\StaticDataStore.cs",
+              "RelativeToolTip": "..\\Projects\\Strxr.Trader.Blazor.Components\\Services\\StaticData\\StaticDataStore.cs",
+              "ViewState": "AQIAAAYAAAAAAAAAAIAwwA0AAAAHAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-24T18:21:17.62Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 96,
+              "Title": "StaticDataService.cs",
+              "DocumentMoniker": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.Blazor.Components\\Services\\StaticData\\StaticDataService.cs",
+              "RelativeDocumentMoniker": "..\\Projects\\Strxr.Trader.Blazor.Components\\Services\\StaticData\\StaticDataService.cs",
+              "ToolTip": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.Blazor.Components\\Services\\StaticData\\StaticDataService.cs",
+              "RelativeToolTip": "..\\Projects\\Strxr.Trader.Blazor.Components\\Services\\StaticData\\StaticDataService.cs",
+              "ViewState": "AQIAACsAAAAAAAAAAAAjwDsAAAAQAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-24T18:20:58.287Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 98,
+              "Title": "BasketOrderValidator.cs",
+              "DocumentMoniker": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.Blazor.Components\\ViewModels\\Validators\\BasketOrderValidator.cs",
+              "RelativeDocumentMoniker": "..\\Projects\\Strxr.Trader.Blazor.Components\\ViewModels\\Validators\\BasketOrderValidator.cs",
+              "ToolTip": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.Blazor.Components\\ViewModels\\Validators\\BasketOrderValidator.cs",
+              "RelativeToolTip": "..\\Projects\\Strxr.Trader.Blazor.Components\\ViewModels\\Validators\\BasketOrderValidator.cs",
+              "ViewState": "AQIAAAUAAAAAAAAAAAAtwBMAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-30T18:38:25.712Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 97,
+              "Title": "JsonPropertyNameOnlyConverter.cs",
+              "DocumentMoniker": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.Common\\Json\\JsonPropertyNameOnlyConverter.cs",
+              "RelativeDocumentMoniker": "..\\Projects\\Strxr.Trader.Common\\Json\\JsonPropertyNameOnlyConverter.cs",
+              "ToolTip": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.Common\\Json\\JsonPropertyNameOnlyConverter.cs",
+              "RelativeToolTip": "..\\Projects\\Strxr.Trader.Common\\Json\\JsonPropertyNameOnlyConverter.cs",
+              "ViewState": "AQIAAAYAAAAAAAAAAIBJwAwAAAAFAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-29T13:28:05.509Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 99,
+              "Title": "TradingServiceModels.cs",
+              "DocumentMoniker": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.Blazor.Components\\Models\\Trading\\TradingServiceModels.cs",
+              "RelativeDocumentMoniker": "..\\Projects\\Strxr.Trader.Blazor.Components\\Models\\Trading\\TradingServiceModels.cs",
+              "ToolTip": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.Blazor.Components\\Models\\Trading\\TradingServiceModels.cs",
+              "RelativeToolTip": "..\\Projects\\Strxr.Trader.Blazor.Components\\Models\\Trading\\TradingServiceModels.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAoAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-24T18:19:12.616Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 100,
+              "Title": "BasketOrderServiceModels.cs",
+              "DocumentMoniker": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.Blazor.Components\\Models\\Trading\\BasketOrderServiceModels.cs",
+              "RelativeDocumentMoniker": "..\\Projects\\Strxr.Trader.Blazor.Components\\Models\\Trading\\BasketOrderServiceModels.cs",
+              "ToolTip": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.Blazor.Components\\Models\\Trading\\BasketOrderServiceModels.cs",
+              "RelativeToolTip": "..\\Projects\\Strxr.Trader.Blazor.Components\\Models\\Trading\\BasketOrderServiceModels.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAUAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-24T18:19:06.42Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 102,
+              "Title": "LoginValidator.cs",
+              "DocumentMoniker": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.Blazor.Components\\ViewModels\\Validators\\LoginValidator.cs",
+              "RelativeDocumentMoniker": "..\\Projects\\Strxr.Trader.Blazor.Components\\ViewModels\\Validators\\LoginValidator.cs",
+              "ToolTip": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.Blazor.Components\\ViewModels\\Validators\\LoginValidator.cs",
+              "RelativeToolTip": "..\\Projects\\Strxr.Trader.Blazor.Components\\ViewModels\\Validators\\LoginValidator.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA4AAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-24T18:27:48.168Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 101,
+              "Title": "Strxr.Trader.Blazor.Components.csproj",
+              "DocumentMoniker": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.Blazor.Components\\Strxr.Trader.Blazor.Components.csproj",
+              "RelativeDocumentMoniker": "..\\Projects\\Strxr.Trader.Blazor.Components\\Strxr.Trader.Blazor.Components.csproj",
+              "ToolTip": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.Blazor.Components\\Strxr.Trader.Blazor.Components.csproj*",
+              "RelativeToolTip": "..\\Projects\\Strxr.Trader.Blazor.Components\\Strxr.Trader.Blazor.Components.csproj*",
+              "ViewState": "AQIAAAwAAAAAAAAAAIBJwB4AAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2024-07-01T16:03:21.289Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 103,
+              "Title": "UnixTicksDateTimeConverter.cs",
+              "DocumentMoniker": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.Common\\Json\\UnixTicksDateTimeConverter.cs",
+              "RelativeDocumentMoniker": "..\\Projects\\Strxr.Trader.Common\\Json\\UnixTicksDateTimeConverter.cs",
+              "ToolTip": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.Common\\Json\\UnixTicksDateTimeConverter.cs",
+              "RelativeToolTip": "..\\Projects\\Strxr.Trader.Common\\Json\\UnixTicksDateTimeConverter.cs",
+              "ViewState": "AQIAAAQAAAAAAAAAAIBJwAcAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-29T13:35:43.2Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 104,
+              "Title": "BooleanYNConverter.cs",
+              "DocumentMoniker": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.Common\\Json\\BooleanYNConverter.cs",
+              "RelativeDocumentMoniker": "..\\Projects\\Strxr.Trader.Common\\Json\\BooleanYNConverter.cs",
+              "ToolTip": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.Common\\Json\\BooleanYNConverter.cs",
+              "RelativeToolTip": "..\\Projects\\Strxr.Trader.Common\\Json\\BooleanYNConverter.cs",
+              "ViewState": "AQIAAAYAAAAAAAAAAIBJwCIAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-25T19:05:14.355Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 105,
+              "Title": "ResolvedSymbols.cs",
+              "DocumentMoniker": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.Blazor.Components\\Services\\StaticData\\ResolvedSymbols.cs",
+              "RelativeDocumentMoniker": "..\\Projects\\Strxr.Trader.Blazor.Components\\Services\\StaticData\\ResolvedSymbols.cs",
+              "ToolTip": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.Blazor.Components\\Services\\StaticData\\ResolvedSymbols.cs",
+              "RelativeToolTip": "..\\Projects\\Strxr.Trader.Blazor.Components\\Services\\StaticData\\ResolvedSymbols.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAkAAAAzAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-24T18:20:52.938Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 106,
+              "Title": "FactoryHelper.cs",
+              "DocumentMoniker": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.Common\\Helpers\\FactoryHelper.cs",
+              "RelativeDocumentMoniker": "..\\Projects\\Strxr.Trader.Common\\Helpers\\FactoryHelper.cs",
+              "ToolTip": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.Common\\Helpers\\FactoryHelper.cs",
+              "RelativeToolTip": "..\\Projects\\Strxr.Trader.Common\\Helpers\\FactoryHelper.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA4AAAAMAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-19T16:17:55.11Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 107,
+              "Title": "LoginViewModel.cs",
+              "DocumentMoniker": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.Blazor.Components\\ViewModels\\Authentication\\LoginViewModel.cs",
+              "RelativeDocumentMoniker": "..\\Projects\\Strxr.Trader.Blazor.Components\\ViewModels\\Authentication\\LoginViewModel.cs",
+              "ToolTip": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.Blazor.Components\\ViewModels\\Authentication\\LoginViewModel.cs",
+              "RelativeToolTip": "..\\Projects\\Strxr.Trader.Blazor.Components\\ViewModels\\Authentication\\LoginViewModel.cs",
+              "ViewState": "AQIAAAwAAAAAAAAAAAAQwAwAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-24T18:27:42.075Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 108,
+              "Title": "DbEnums.cs",
+              "DocumentMoniker": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.Blazor.Components\\Models\\StaticData\\DbEnums.cs",
+              "RelativeDocumentMoniker": "..\\Projects\\Strxr.Trader.Blazor.Components\\Models\\StaticData\\DbEnums.cs",
+              "ToolTip": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.Blazor.Components\\Models\\StaticData\\DbEnums.cs",
+              "RelativeToolTip": "..\\Projects\\Strxr.Trader.Blazor.Components\\Models\\StaticData\\DbEnums.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAIAAAAPAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-24T18:18:58.106Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 109,
+              "Title": "ServicesHelper.cs",
+              "DocumentMoniker": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.Common\\ServicesHelper.cs",
+              "RelativeDocumentMoniker": "..\\Projects\\Strxr.Trader.Common\\ServicesHelper.cs",
+              "ToolTip": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.Common\\ServicesHelper.cs",
+              "RelativeToolTip": "..\\Projects\\Strxr.Trader.Common\\ServicesHelper.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAYAAAARAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-10T15:19:54.967Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 110,
+              "Title": "UpDownIndicator.razor.cs",
+              "DocumentMoniker": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.Blazor.Components\\Components\\UpDownIndicator.razor.cs",
+              "RelativeDocumentMoniker": "..\\Projects\\Strxr.Trader.Blazor.Components\\Components\\UpDownIndicator.razor.cs",
+              "ToolTip": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.Blazor.Components\\Components\\UpDownIndicator.razor.cs",
+              "RelativeToolTip": "..\\Projects\\Strxr.Trader.Blazor.Components\\Components\\UpDownIndicator.razor.cs",
+              "ViewState": "AQIAAA0AAAAAAAAAAAAzwBgAAAANAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-05T16:01:00.577Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 133,
+              "Title": "Strxr.Trader.Client.Services.csproj",
+              "DocumentMoniker": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.Models\\Strxr.Trader.Client.Services.csproj",
+              "RelativeDocumentMoniker": "..\\Projects\\Strxr.Trader.Models\\Strxr.Trader.Client.Services.csproj",
+              "ToolTip": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.Models\\Strxr.Trader.Client.Services.csproj",
+              "RelativeToolTip": "..\\Projects\\Strxr.Trader.Models\\Strxr.Trader.Client.Services.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2024-07-05T19:09:14.343Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 134,
+              "Title": "AuthService.cs",
+              "DocumentMoniker": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.Models\\Authentication\\AuthService.cs",
+              "RelativeDocumentMoniker": "..\\Projects\\Strxr.Trader.Models\\Authentication\\AuthService.cs",
+              "ToolTip": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.Models\\Authentication\\AuthService.cs",
+              "RelativeToolTip": "..\\Projects\\Strxr.Trader.Models\\Authentication\\AuthService.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-22T12:56:19.189Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 135,
+              "Title": "BasketOrdersService.cs",
+              "DocumentMoniker": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.Models\\Trading\\BasketOrdersService.cs",
+              "RelativeDocumentMoniker": "..\\Projects\\Strxr.Trader.Models\\Trading\\BasketOrdersService.cs",
+              "ToolTip": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.Models\\Trading\\BasketOrdersService.cs",
+              "RelativeToolTip": "..\\Projects\\Strxr.Trader.Models\\Trading\\BasketOrdersService.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-22T12:55:16.565Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 136,
+              "Title": "HttpExtensions.cs",
+              "DocumentMoniker": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.Models\\HttpExtensions.cs",
+              "RelativeDocumentMoniker": "..\\Projects\\Strxr.Trader.Models\\HttpExtensions.cs",
+              "ToolTip": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.Models\\HttpExtensions.cs",
+              "RelativeToolTip": "..\\Projects\\Strxr.Trader.Models\\HttpExtensions.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-22T12:56:19.461Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 137,
+              "Title": "HttpUtils.cs",
+              "DocumentMoniker": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.Models\\HttpUtils.cs",
+              "RelativeDocumentMoniker": "..\\Projects\\Strxr.Trader.Models\\HttpUtils.cs",
+              "ToolTip": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.Models\\HttpUtils.cs",
+              "RelativeToolTip": "..\\Projects\\Strxr.Trader.Models\\HttpUtils.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-22T12:56:19.579Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 138,
+              "Title": "StaticDataService.cs",
+              "DocumentMoniker": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.Models\\StaticData\\StaticDataService.cs",
+              "RelativeDocumentMoniker": "..\\Projects\\Strxr.Trader.Models\\StaticData\\StaticDataService.cs",
+              "ToolTip": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.Models\\StaticData\\StaticDataService.cs",
+              "RelativeToolTip": "..\\Projects\\Strxr.Trader.Models\\StaticData\\StaticDataService.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-22T12:54:52.787Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 139,
+              "Title": "ResponseModel.cs",
+              "DocumentMoniker": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.Models\\Models\\Http\\ResponseModel.cs",
+              "RelativeDocumentMoniker": "..\\Projects\\Strxr.Trader.Models\\Models\\Http\\ResponseModel.cs",
+              "ToolTip": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.Models\\Models\\Http\\ResponseModel.cs",
+              "RelativeToolTip": "..\\Projects\\Strxr.Trader.Models\\Models\\Http\\ResponseModel.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-10T12:55:20.396Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 111,
+              "Title": "CommandButton.razor.cs",
+              "DocumentMoniker": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.Blazor.Components\\Components\\CommandButton.razor.cs",
+              "RelativeDocumentMoniker": "..\\Projects\\Strxr.Trader.Blazor.Components\\Components\\CommandButton.razor.cs",
+              "ToolTip": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.Blazor.Components\\Components\\CommandButton.razor.cs",
+              "RelativeToolTip": "..\\Projects\\Strxr.Trader.Blazor.Components\\Components\\CommandButton.razor.cs",
+              "ViewState": "AQIAAGIAAAAAAAAAAAAswG0AAAAjAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-05T14:31:12.519Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 129,
+              "Title": "ServiceModels.cs",
+              "DocumentMoniker": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.Models\\ServiceModels.cs",
+              "RelativeDocumentMoniker": "..\\Projects\\Strxr.Trader.Models\\ServiceModels.cs",
+              "ToolTip": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.Models\\ServiceModels.cs",
+              "RelativeToolTip": "..\\Projects\\Strxr.Trader.Models\\ServiceModels.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-11T16:39:02.815Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 112,
+              "Title": "EnumConverter.cs",
+              "DocumentMoniker": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.Common\\Helpers\\EnumConverter.cs",
+              "RelativeDocumentMoniker": "..\\Projects\\Strxr.Trader.Common\\Helpers\\EnumConverter.cs",
+              "ToolTip": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.Common\\Helpers\\EnumConverter.cs",
+              "RelativeToolTip": "..\\Projects\\Strxr.Trader.Common\\Helpers\\EnumConverter.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAYAAAAlAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-17T17:27:22.526Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 113,
+              "Title": "ApiConfig.cs",
+              "DocumentMoniker": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.Common\\ApiConfig.cs",
+              "RelativeDocumentMoniker": "..\\Projects\\Strxr.Trader.Common\\ApiConfig.cs",
+              "ToolTip": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.Common\\ApiConfig.cs",
+              "RelativeToolTip": "..\\Projects\\Strxr.Trader.Common\\ApiConfig.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA8AAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-01T13:02:47.72Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 114,
+              "Title": "ToastProvider.razor",
+              "DocumentMoniker": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.Blazor.Components\\Components\\ToastProvider.razor",
+              "RelativeDocumentMoniker": "..\\Projects\\Strxr.Trader.Blazor.Components\\Components\\ToastProvider.razor",
+              "ToolTip": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.Blazor.Components\\Components\\ToastProvider.razor",
+              "RelativeToolTip": "..\\Projects\\Strxr.Trader.Blazor.Components\\Components\\ToastProvider.razor",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABEAAABAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-07-01T17:34:28.263Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 115,
+              "Title": "ClosingPage.razor.cs",
+              "DocumentMoniker": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.Blazor.Components\\Pages\\ClosingPage.razor.cs",
+              "RelativeDocumentMoniker": "..\\Projects\\Strxr.Trader.Blazor.Components\\Pages\\ClosingPage.razor.cs",
+              "ToolTip": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.Blazor.Components\\Pages\\ClosingPage.razor.cs",
+              "RelativeToolTip": "..\\Projects\\Strxr.Trader.Blazor.Components\\Pages\\ClosingPage.razor.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAoAAAAmAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-16T18:21:55.634Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 116,
+              "Title": "PriceLadder.razor",
+              "DocumentMoniker": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.Blazor.Components\\Components\\PriceLadder.razor",
+              "RelativeDocumentMoniker": "..\\Projects\\Strxr.Trader.Blazor.Components\\Components\\PriceLadder.razor",
+              "ToolTip": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.Blazor.Components\\Components\\PriceLadder.razor",
+              "RelativeToolTip": "..\\Projects\\Strxr.Trader.Blazor.Components\\Components\\PriceLadder.razor",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAATAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-07-16T18:26:44.849Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 117,
+              "Title": "ClosingPage.razor",
+              "DocumentMoniker": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.Blazor.Components\\Pages\\ClosingPage.razor",
+              "RelativeDocumentMoniker": "..\\Projects\\Strxr.Trader.Blazor.Components\\Pages\\ClosingPage.razor",
+              "ToolTip": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.Blazor.Components\\Pages\\ClosingPage.razor",
+              "RelativeToolTip": "..\\Projects\\Strxr.Trader.Blazor.Components\\Pages\\ClosingPage.razor",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAUAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-07-16T17:55:41.054Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 118,
+              "Title": "MyStyles.css",
+              "DocumentMoniker": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.WPF.Hybrid\\wwwroot\\css\\MyStyles.css",
+              "RelativeDocumentMoniker": "..\\Projects\\Strxr.Trader.WPF.Hybrid\\wwwroot\\css\\MyStyles.css",
+              "ToolTip": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.WPF.Hybrid\\wwwroot\\css\\MyStyles.css",
+              "RelativeToolTip": "..\\Projects\\Strxr.Trader.WPF.Hybrid\\wwwroot\\css\\MyStyles.css",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABUAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2024-07-04T18:56:24.468Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 119,
+              "Title": "index.html",
+              "DocumentMoniker": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.WPF.Hybrid\\wwwroot\\index.html",
+              "RelativeDocumentMoniker": "..\\Projects\\Strxr.Trader.WPF.Hybrid\\wwwroot\\index.html",
+              "ToolTip": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.WPF.Hybrid\\wwwroot\\index.html",
+              "RelativeToolTip": "..\\Projects\\Strxr.Trader.WPF.Hybrid\\wwwroot\\index.html",
+              "ViewState": "AQIAAAAAAAAAAAAAAIBJwBUAAAAmAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2024-07-04T19:11:26.774Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 120,
+              "Title": "Task.cs",
+              "DocumentMoniker": "C:\\Users\\abhay\\AppData\\Local\\Temp\\.vsdbgsrc\\b3ab4fb85b206f2413edb729cada949a41704b6f8655f0c544f8427c6a3a5c21\\Task.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\Users\\abhay\\AppData\\Local\\Temp\\.vsdbgsrc\\b3ab4fb85b206f2413edb729cada949a41704b6f8655f0c544f8427c6a3a5c21\\Task.cs",
+              "ToolTip": "C:\\Users\\abhay\\AppData\\Local\\Temp\\.vsdbgsrc\\b3ab4fb85b206f2413edb729cada949a41704b6f8655f0c544f8427c6a3a5c21\\Task.cs",
+              "RelativeToolTip": "..\\..\\..\\..\\Users\\abhay\\AppData\\Local\\Temp\\.vsdbgsrc\\b3ab4fb85b206f2413edb729cada949a41704b6f8655f0c544f8427c6a3a5c21\\Task.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-12T19:33:47.47Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 121,
+              "Title": "ExampleJsInterop.cs",
+              "DocumentMoniker": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.Blazor.Components\\ExampleJsInterop.cs",
+              "RelativeDocumentMoniker": "..\\Projects\\Strxr.Trader.Blazor.Components\\ExampleJsInterop.cs",
+              "ToolTip": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.Blazor.Components\\ExampleJsInterop.cs",
+              "RelativeToolTip": "..\\Projects\\Strxr.Trader.Blazor.Components\\ExampleJsInterop.cs",
+              "ViewState": "AQIAAAMAAAAAAAAAAIBJwAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-12T16:27:35.854Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 130,
+              "Title": "TradingServiceModels.cs",
+              "DocumentMoniker": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.Models\\Trading\\TradingServiceModels.cs",
+              "RelativeDocumentMoniker": "..\\Projects\\Strxr.Trader.Models\\Trading\\TradingServiceModels.cs",
+              "ToolTip": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.Models\\Trading\\TradingServiceModels.cs",
+              "RelativeToolTip": "..\\Projects\\Strxr.Trader.Models\\Trading\\TradingServiceModels.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-11T16:37:14.551Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 131,
+              "Title": "BasketOrderServiceModels.cs",
+              "DocumentMoniker": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.Models\\Trading\\BasketOrderServiceModels.cs",
+              "RelativeDocumentMoniker": "..\\Projects\\Strxr.Trader.Models\\Trading\\BasketOrderServiceModels.cs",
+              "ToolTip": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.Models\\Trading\\BasketOrderServiceModels.cs",
+              "RelativeToolTip": "..\\Projects\\Strxr.Trader.Models\\Trading\\BasketOrderServiceModels.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-11T16:37:34.81Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 132,
+              "Title": "StrxrModelBase.cs",
+              "DocumentMoniker": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.Models\\StrxrModelBase.cs",
+              "RelativeDocumentMoniker": "..\\Projects\\Strxr.Trader.Models\\StrxrModelBase.cs",
+              "ToolTip": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.Models\\StrxrModelBase.cs",
+              "RelativeToolTip": "..\\Projects\\Strxr.Trader.Models\\StrxrModelBase.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-10T12:51:06.515Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 122,
+              "Title": "DialogService.razor",
+              "DocumentMoniker": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.Blazor.Components\\Components\\Dialogs\\DialogService.razor",
+              "RelativeDocumentMoniker": "..\\Projects\\Strxr.Trader.Blazor.Components\\Components\\Dialogs\\DialogService.razor",
+              "ToolTip": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.Blazor.Components\\Components\\Dialogs\\DialogService.razor",
+              "RelativeToolTip": "..\\Projects\\Strxr.Trader.Blazor.Components\\Components\\Dialogs\\DialogService.razor",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAEAAAAbAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-07-04T15:54:43.94Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 123,
+              "Title": "ApiConfig.json",
+              "DocumentMoniker": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.WPF.Hybrid\\Config\\Staging\\ApiConfig.json",
+              "RelativeDocumentMoniker": "..\\Projects\\Strxr.Trader.WPF.Hybrid\\Config\\Staging\\ApiConfig.json",
+              "ToolTip": "C:\\ST RXR\\UI Main\\ui\\Projects\\Strxr.Trader.WPF.Hybrid\\Config\\Staging\\ApiConfig.json",
+              "RelativeToolTip": "..\\Projects\\Strxr.Trader.WPF.Hybrid\\Config\\Staging\\ApiConfig.json",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAMAAAAUAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2024-07-01T18:02:05.453Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

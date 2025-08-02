@@ -1,0 +1,183 @@
+﻿@page "/TraderHome"
+@using System.Timers
+@using Strxr.Trader.Blazor.Components.Services.Cache
+@using Strxr.Trader.Blazor.Components.ViewModels.Trading
+@using KafkaConsumer = Strxr.Trader.Blazor.Components.Services.Kafka.KafkaConsumer
+@using KafkaSubscriptionType = Strxr.Trader.Blazor.Components.Services.Kafka.KafkaSubscriptionType
+@inherits StrxrBaseComponent
+<style>
+    /* Custom styles for Bootstrap buttons */
+    /* Custom styles for Bootstrap buttons */
+    .btn-custom-primary {
+        color: #ffffff !important; /* White text */
+        background-color: #007bff !important; /* Bootstrap primary blue */
+    }
+
+        .btn-custom-primary:hover {
+            color: #ffffff !important; /* White text */
+            background-color: #0056b3 !important; /* Darker blue for hover */
+        }
+
+        .btn-custom-primary:disabled,
+        .btn-custom-primary[disabled] {
+            color: #cccccc !important; /* Light gray text for disabled state */
+            background-color: #007bff !important; /* Same blue background */
+            opacity: 0.65; /* Lower opacity to indicate disabled state */
+        }
+
+    .btn-custom-secondary {
+        color: #ffffff !important; /* White text */
+        background-color: #6c757d !important; /* Bootstrap secondary gray */
+    }
+
+        .btn-custom-secondary:hover {
+            color: #ffffff !important; /* White text */
+            background-color: #5a6268 !important; /* Darker gray for hover */
+        }
+
+        .btn-custom-secondary:disabled,
+        .btn-custom-secondary[disabled] {
+            color: #cccccc !important; /* Light gray text for disabled state */
+            background-color: #6c757d !important; /* Same gray background */
+            opacity: 0.65; /* Lower opacity to indicate disabled state */
+        }
+</style>
+<OptionChainsViewer @ref="optChainViewer" TCacheType="OptionChainViewModel"></OptionChainsViewer>
+<div style="font-weight: bold">
+    <Label >AAPL  </Label>
+    <UpDownIndicator @bind-BaseValue="_basePrice" @bind-Value="_currentPrice"></UpDownIndicator>
+</div>
+<BuySellButton @bind-BuySellValue="transactionType"/>
+<MultiLineParagraph Lines="@messageLines"/>
+
+
+<DialogService @ref="dlgService"></DialogService>
+<button class="btn btn-primary btn-custom-primary" @onclick="Callback" disabled="@disabled">Change Paragraph</button>
+<button class="btn btn-primary" @onclick="ShowToast">Show Toast</button>
+<button class="btn btn-secondary btn-custom-secondary" @onclick="Disconnect">Disconnect</button>
+<p>
+<button @onclick="subscribe">Subscribe AAPL</button>
+<button @onclick="unsubscribe">UnSubscribe AAPL</button>
+</p>
+<p>
+    <button @onclick="subscribeAMZN">Subscribe AMZN</button>
+    <button @onclick="unsubscribeAMZN">UnSubscribe AMZN</button>
+</p>
+<p>
+    <button @onclick="subscribeMSFT">Subscribe MSFT</button>
+    <button @onclick="unsubscribeMSFT">UnSubscribe MSFT</button>
+</p>
+<button id="overviewDemoSelectButton" class="btn border-primary btn-primary m-1">Select CSV File</button>
+<DxUpload ShowFileList="false" UploadMode="UploadMode.OnButtonClick" 
+          @ref="upload" ShowSelectButton="false" 
+          ExternalSelectButtonCssSelector="#overviewDemoSelectButton" 
+          Visible="false" AcceptedFileTypes="allowedFiles" 
+          MaxFileCount="1"
+          SelectedFilesChanged="OnSelectedFilesChanged"/>
+<label class="dxbl-text">
+    Test of Label
+</label>
+<ToastProvider/>
+@* <h1>@transactionType</h1>
+<h1>@_currentPrice</h1>
+ *@<h1>@aaplBar</h1>
+<h1>@amznBar</h1>
+<h1>@msftBar</h1>
+
+@code {
+    public string transactionType { get; set; } = BasketConstants.Sell;
+    private decimal _basePrice = 100m;
+    public decimal _currentPrice { get; set; }= 100m;
+    public string  aaplBar { get; set; } = "AAPL Bar";
+    public string amznBar { get; set; } = "AMZN Bar";
+    public string msftBar { get; set; } = "MSFT Bar";
+
+    private KafkaConsumer sub;
+    protected override void OnInitialized()
+    {
+        // var timer = new Timer(1000); // Update every second (adjust as needed)
+        // timer.Elapsed += UpdateStockPrice;
+        // timer.Start();
+    }
+    private async void UpdateStockPrice(object source, ElapsedEventArgs e)
+    {
+        await InvokeAsync(UpdateTimerPrice);
+        //InvokeAsync(StateHasChanged); // Trigger UI update
+    }
+
+    private void UpdateTimerPrice()
+    {
+        var random = new Random();
+        var change = random.Next(-50, 50) / 100.0m; // Random price change
+        _currentPrice += change;
+    }
+
+    private async void Callback(MouseEventArgs obj)
+    {
+        //sub.Stop();
+        messageLines = new[] { "This is test", "Gangal" };
+        bool a = await dlgService.ShowConfirmationAsync("Some Confirmation",["This is dialog service"], ConfirmationType.OkCancel);
+    }
+
+    private async void ShowToast(MouseEventArgs obj)
+    {
+        //var ba = new CognitoAuthService("aa", "bb", "cc");
+        //var c = await ba.SignInAsync("a", "b");
+        //ToastService.ShowInfo(AppState, "Test Message");
+        //sub = new KafkaConsumer("strxr_rt_bars_TSLA",  _serviceHelper);
+        //sub.Start();
+        //var s = await tsvc.ConnectToTws(null);
+        //var a = await tsvc.DisConnectFromTws();
+        //kcm.SubscribeToTopic("AAPL", BlazorComponentId);
+        // var a = await staticDataSvc.GetContractDetails("AAPL");
+        // var b = await staticDataSvc.GetContractDetails("ABHAY");
+        // var c = await staticDataSvc.GetDbEnums();
+        RedisTest();
+    }
+    
+    private DxUpload upload;
+    private List<string> allowedFiles = ["text/csv"];
+    private bool disabled = true;
+
+    private void OnSelectedFilesChanged(IEnumerable<UploadFileInfo> obj)
+    {
+        var a = obj.ToList();
+    }
+
+    private async void Disconnect()
+    {
+        await tsvc.DisConnectFromTws();
+        kcm.ClearAllSubscriptions();
+    }
+
+    private async void subscribe()
+    {
+        await optChainViewer.ShowAsync("AAPL");
+        //kcm.SubscribeToTopic( KafkaSubscriptionType.StockMarketData,"AAPL", BlazorComponentId);
+    }
+
+    private void unsubscribe()
+    {
+    }
+    private void subscribeAMZN()
+    {
+        kcm.SubscribeToTopic(KafkaSubscriptionType.OptionsMarketData, "AMZN", BlazorComponentId);
+    }
+
+    private void unsubscribeAMZN()
+    {
+    }
+
+    private void subscribeMSFT()
+    {
+        kcm.SubscribeToTopic(KafkaSubscriptionType.StockMarketData,"MSFT", BlazorComponentId);
+    }
+
+    private void unsubscribeMSFT()
+    {
+    }
+
+
+}
+
+

@@ -1,0 +1,267 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Collections.ObjectModel;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+using System.Timers;
+using Microsoft.AspNetCore.Components;
+using Microsoft.Extensions.Logging;
+using Microsoft.JSInterop;
+using Strxr.Trader.Common.Interfaces.Routing;
+using Strxr.Trader.Common.Interfaces;
+using Strxr.Trader.Common.Routing;
+using Strxr.Trader.Blazor.Components.Components;
+using DevExpress.Blazor;
+using Microsoft.AspNetCore.Authorization;
+using Microsoft.AspNetCore.Components.Web;
+using Strxr.Trader.Common.ExcelServices;
+using Strxr.Trader.Common.FileServices;
+using CsvHelper.Configuration.Attributes;
+using CsvHelper.TypeConversion;
+using DevExpress.Blazor.Internal;
+using Strxr.Trader.Blazor.Components.Components.Dialogs;
+using DevExpress.XtraPrinting.Native;
+using Strxr.Trader.Common.Collections;
+using Strxr.Trader.ViewModels.StaticData;
+using Strxr.Trader.ViewModels.Trading;
+
+namespace Strxr.Trader.Blazor.Components.Pages.Trader
+{
+    public class BasketSummary
+    {
+        public string Description { get; set; } = "Buy orders";
+        public string Currency { get; set; } = "USD";
+
+        public decimal FilledOrders { get; set; }
+        public decimal TotalOrders { get; set; }
+        public decimal PercentOrders { get; set; }
+    }
+
+    public class Order
+    {
+        public string? OrderId { get; set; }
+        public string? Account { get; set; }
+        public DateTime Time { get; set; }
+        public string? Submitter { get; set; }
+        public string? OrderRef { get; set; }
+        public string? Action { get; set; }
+        public string? FinancialInstrument { get; set; }
+        public string Symbol { get; set; }
+        public decimal Quantity { get; set; }
+        public decimal Price { get; set; }
+        public string? Exchange { get; set; }
+        public decimal Commission { get; set; }
+        public string? ExternalUser { get; set; }
+    }
+
+    [Route(RouteConstants.Routes.BasketTrades)]
+    public partial class BasketTrades : StrxrBaseComponent
+    {
+        [Inject]
+        private BasketOrderViewModel _basketOrderVm { get; set; }
+
+        public BasketViewModel Basket => _basketOrderVm.BasketVm;
+        public ObservableDictionaryCollection<OrderViewModel> BasketOrders => _basketOrderVm.BasketOrders;
+        public string BasketSource { get; set; } = "File";
+        public string FileSource { get; set; } = "File";
+        public string DbSource { get; set; } = "Database";
+
+        //ABHAY
+        public List<string> UserAccounts { get; set; } =
+        [
+            "Abhay123",
+            "Anthony",
+            "Sam345"
+        ];
+
+        public string SelectedUser { get; set; } = "Abhay123";
+        public decimal BasketLoadMultiplier { get; set; } = 1;
+
+        public List<string> OrderTypes = StaticDataStore.ServiceEnums.OrderType ;
+
+        public List<string> Instruments = ResolvedSymbols.GetResolvedSymbols();
+
+        private string _excelFileText;
+        private int _selectedExcelComboIndex { get; set; }= 0;
+        private ObservableCollection<FileName> _excelFilesSource { get; set; } = [];
+        private FileName? _selectedExcelFile { get; set; }
+        private IEnumerable<string> _dbBasketSource { get; set; }
+        private FileName _selectedDbBasket { get; set; }
+
+        IGrid Grid { get; set; }
+        public DxContextMenu BasketContextMenu { get; set; }
+
+        const string ExportFileName = "ExportResult";
+        //ABHAY - Move to appstate
+        private const string CsvBaseFolder = @"C:\ST RXR\Basket Files";
+
+        protected override void OnInitialized()
+        {
+            base.OnInitialized();
+            FileName.GetFilesFromFolder(CsvBaseFolder).ForEach((f)=> _excelFilesSource.Add(f));
+        }
+
+        void ColumnChooserItem_Click(ToolbarItemClickEventArgs e)
+        {
+            Grid.ShowColumnChooser();
+        }
+        async Task ExportXlsxItem_Click()
+        {
+            await Grid.ExportToXlsxAsync(ExportFileName);
+        }
+        async Task ExportXlsItem_Click()
+        {
+            await Grid.ExportToXlsAsync(ExportFileName);
+        }
+        async Task ExportCsvItem_Click()
+        {
+            await Grid.ExportToCsvAsync(ExportFileName);
+        }
+
+        private void CancelClicked(OrderViewModel order)
+        {
+            order.IsTransmitDisabled = !order.IsTransmitDisabled;
+        }
+
+        private async void OnContextMenu(MouseEventArgs args)
+        {
+            await BasketContextMenu.ShowAsync(args);
+        }
+
+        private async void OnKeyDown(KeyboardEventArgs args)
+        {
+            if (args.Key == "F10" && args.ShiftKey)
+                await BasketContextMenu.ShowAsync(ContextMenuPosition.Center);
+        }
+
+        private async void OnBrowseClick(MouseEventArgs obj)
+        {
+            var csvFile = AppState.FileDialogService.OpenFileAsync().Result;
+            if (!string.IsNullOrEmpty(csvFile))
+            {
+                //Add the file to dropdown if it's not there.
+                int itemIndex = _excelFilesSource.FindIndex(f =>
+                    string.Equals(f.FullName, csvFile, StringComparison.CurrentCultureIgnoreCase));
+                if (itemIndex < 0)
+                {
+                    var csvFileName = new FileName(csvFile);
+                    _excelFilesSource.Add(csvFileName);
+                    _selectedExcelFile = csvFileName;
+                }
+                else
+                {
+                    _selectedExcelFile = _excelFilesSource[itemIndex];
+                }
+
+                //Load the file
+                OnLoadBasket();
+            }
+
+        }
+
+        private string GetFileNameFromDropdown()
+        {
+            if (_selectedExcelFile == null && string.IsNullOrEmpty(_excelFileText))
+            {
+                ToastService.ShowWarning(AppState, $"No file selected. Please select some file.");
+                return string.Empty;
+            }
+
+            var fullFileName = _selectedExcelFile == null ? _excelFileText : _selectedExcelFile.FullName;
+            if (string.IsNullOrEmpty(Path.GetDirectoryName(fullFileName)))
+            {
+                fullFileName = Path.Combine(CsvBaseFolder, fullFileName);
+            }
+
+            //If the file name does not have extension, make it a CSV file
+            if (string.IsNullOrEmpty(Path.GetExtension(fullFileName)))
+            {
+                fullFileName = fullFileName + ".csv";
+            }
+
+            if (Path.GetExtension(fullFileName).ToUpper() != ".CSV")
+            {
+                ToastService.ShowWarning(AppState,$"The selected file is not CSV file. Please select some CSV file.");
+                return string.Empty;
+
+            }
+            return fullFileName;
+        }
+
+        private void OnLoadBasket()
+        {
+            var fileToImport = GetFileNameFromDropdown();
+            //Import if user has selected proper file
+            if (!string.IsNullOrEmpty(fileToImport))
+            {
+                if (!File.Exists(fileToImport))
+                {
+                    ToastService.ShowWarning(AppState, $"File {fileToImport} does not exist");
+                    return;
+                }
+
+                var importedOrders = AppState.CsvDataService.ImportFromCsv<OrderViewModel>(fileToImport);
+                if (importedOrders.Count > 0)
+                {
+                    BasketOrders.Clear();
+                    foreach (var item in importedOrders)
+                    {
+                        BasketOrders.Add(item);
+                    }
+                    ToastService.ShowSuccess(AppState, $"Successfully loaded {importedOrders.Count} orders from file {fileToImport}");
+                }
+                else
+                {
+                    ToastService.ShowInfo(AppState, $"No data found in file {fileToImport}");
+                }
+            }
+        }
+
+        private async void OnSaveBasketTemplate()
+        {
+            bool selectedFromDialog = _selectedExcelFile == null;
+            var fileToExport = _selectedExcelFile == null ? AppState.FileDialogService.SaveFileAsync().Result : GetFileNameFromDropdown();
+            if (!string.IsNullOrEmpty(fileToExport))
+            {
+                //Don't show confirmation if file was selected from dialog
+                if (File.Exists(fileToExport) && !selectedFromDialog)
+                {
+                    bool dialogResult = await DlgService.ShowConfirmationAsync("Confirmation",
+                        [$"This operation will overwrite file {fileToExport}", "Are you sure? Please confirm."],
+                        ConfirmationType.YesNo);
+                    if (dialogResult)
+                    {
+                        SaveBasketTemplate(fileToExport);
+                    }
+                }
+                else
+                {
+                    SaveBasketTemplate(fileToExport);
+                }
+            }
+        }
+
+        private void SaveBasketTemplate(string fileToExport)
+        {
+            bool success = AppState.CsvDataService.ExportToCsv(fileToExport, BasketOrders.ToList());
+            if (success)
+            {
+                ToastService.ShowSuccess(AppState, $"Basket file {fileToExport} saved successfully");
+            }
+            else
+            {
+                ToastService.ShowError(AppState, $"Failed to save basket to file {fileToExport}");
+            }
+        }
+
+        protected override async Task<bool> CanCloseView()
+        {
+            bool dialogResult = await DlgService.ShowConfirmationAsync("Confirmation",
+                [$"Are you sure? Please confirm."],
+                ConfirmationType.YesNo);
+
+            return dialogResult;
+        }
+    }
+}

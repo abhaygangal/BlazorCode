@@ -1,0 +1,67 @@
+﻿<NavigationLock ConfirmExternalNavigation="true"
+                OnBeforeInternalNavigation="@OnBeforeInternalNavigationAsync" />
+<div id="sidebar">
+@*     <DxMenu ItemClick="@(e => ((TextFormattingMenuItem)e.ItemInfo.Data).Click())"
+            Data="@MenuItems"
+    >
+        <DataMappings>
+            <DxMenuDataMapping Text="Text"
+                               Children="Children"
+                               BeginGroup="BeginGroup"
+                               CssClass="CssClass"
+                               Enabled="Enabled"  />
+        </DataMappings>
+    </DxMenu>
+ *@    <DxGridLayout CssClass="page-layout" RowSpacing="1.5rem">
+        <Rows>
+            <DxGridLayoutRow Areas="header menu-button" Height="auto"></DxGridLayoutRow>
+            <DxGridLayoutRow Areas="navigation navigation"></DxGridLayoutRow>
+            <DxGridLayoutRow Areas="footer footer" Height="auto"></DxGridLayoutRow>
+        </Rows>
+        <Columns>
+            <DxGridLayoutColumn></DxGridLayoutColumn>
+            <DxGridLayoutColumn Width="auto"></DxGridLayoutColumn>
+        </Columns>
+        <Items>
+            <DxGridLayoutItem Area="header" CssClass="sidebar-header">
+                <Template>
+                    <img class="logo" src="favicon.png" alt="DevExpress logo"/>
+                </Template>
+            </DxGridLayoutItem>
+            <DxGridLayoutItem Area="menu-button" CssClass="sidebar-header menu-button-container">
+                <Template>
+                    <div class="menu-button" onclick="document.getElementById('sidebar').classList.toggle('expanded')"></div>
+                </Template>
+            </DxGridLayoutItem>
+            <DxGridLayoutItem Area="navigation" CssClass="layout-item">
+                <Template>
+                    <div onclick="document.getElementById('sidebar').classList.remove('expanded')">
+                        <DxMenu Orientation="@Orientation.Vertical" CssClass="menu">
+                            <Items>
+                                <DxMenuItem NavigateUrl="/TraderHome" Text="Home" CssClass="menu-item" IconCssClass="icon home-icon"></DxMenuItem>
+                                <DxMenuItem NavigateUrl="/BasketTrades" Text="Basket Trades" CssClass="menu-item" IconCssClass="icon counter-icon"></DxMenuItem>
+                                <DxMenuItem NavigateUrl="/PriceLadder" Text="Price Ladder" CssClass="menu-item" IconCssClass="icon weather-icon"></DxMenuItem>
+                            </Items>
+                        </DxMenu>
+                    </div>
+                </Template>
+            </DxGridLayoutItem>
+            <DxGridLayoutItem Area="footer" CssClass="footer">
+                <Template>
+                    <NavLink href="https://docs.devexpress.com/Blazor/400725/blazor-components" class="button-link">
+                        <DxButton Text="Docs" RenderStyleMode="@ButtonRenderStyleMode.Text" CssClass="footer-button" RenderStyle="@ButtonRenderStyle.Light" IconCssClass="icon docs-icon"></DxButton>
+                    </NavLink>
+                    <NavLink href="https://demos.devexpress.com/blazor/" class="button-link">
+                        <DxButton Text="Demos" RenderStyleMode="@ButtonRenderStyleMode.Text" CssClass="footer-button" RenderStyle="@ButtonRenderStyle.Light" IconCssClass="icon demos-icon"></DxButton>
+                    </NavLink>
+                </Template>
+            </DxGridLayoutItem>
+        </Items>
+    </DxGridLayout>
+</div>
+@code {
+    private async Task OnBeforeInternalNavigationAsync(LocationChangingContext context)
+    {
+        //context.PreventNavigation();
+    }
+}
